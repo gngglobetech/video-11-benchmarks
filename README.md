@@ -9,8 +9,8 @@ Owner-approved scope: **DeepSeek DSpark ON vs OFF only**. No constrained-VRAM sp
 pack-switch arm (**UNVERIFIED**). X's −18% 64GB spill slowdown (servasyy_ai, 2026-11-02) is external boundary
 evidence, **not reproduced locally**.
 
-Video link: added here after publish (watch URL). Benchmark package: this repo. Watch the video on
-**Douglas AI - GNG Globetech** (YouTube).
+Published video (2026-12-28, Public): **https://youtu.be/N_D7xkYC-1s** — on **Douglas AI - GNG Globetech**
+(YouTube). Benchmark package: this repo.
 
 ## Headline measurements
 
