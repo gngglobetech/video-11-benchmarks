@@ -1,0 +1,21 @@
+{
+  "model": "qwen3-vl-8b-instruct",
+  "max_tokens": 420,
+  "items": [
+    {
+      "name": "ep11-thumb-A-scene",
+      "image": "/home/owner/ep11-qc/thumb/scenes/ep11-thumb-A-scene-raw.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for a FRESH 1024x1024 uncropped MOSS-Image scene for VIDEO 11 (Tesla V100 speculative decoding, DSpark on vs off). Concept A: abstract dual-path light race on dark obsidian floor, two luminous streams diverging from one junction (amber/gold right fast, cyan left slower), clean minimal composition with negative space top-left for headline. Return VERDICT: PASS or VERDICT: FAIL on the first line, then <=60 words. Check only what is visible: no readable text/letters/numbers/logos/watermarks/pseudo-text in the generated scene, no people, no computer hardware/branded GPU, clean composition suitable for a 1280x720 thumbnail crop/split, no artifacts, no accidental blur/banding. Do not invent defects."
+    },
+    {
+      "name": "ep11-thumb-B-scene",
+      "image": "/home/owner/ep11-qc/thumb/scenes/ep11-thumb-B-scene-raw.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for a FRESH 1024x1024 uncropped MOSS-Image scene for VIDEO 11 (Tesla V100 speculative decoding, DSpark on vs off). Concept B: abstract speculative sparks at a shiny cyan verification gate; some amber particles pass through and continue bright, others deflect/fade; dark studio with reflections; negative space top-left. Return VERDICT: PASS or VERDICT: FAIL on the first line, then <=60 words. Check only what is visible: no readable text/letters/numbers/logos/watermarks/pseudo-text, no people, no computer hardware/branded GPU, clean composition suitable for a 1280x720 cover crop, no artifacts/blur/banding. Do not invent defects."
+    },
+    {
+      "name": "ep11-thumb-C-scene",
+      "image": "/home/owner/ep11-qc/thumb/scenes/ep11-thumb-C-scene-raw.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for a FRESH 1024x1024 uncropped MOSS-Image scene for VIDEO 11 (Tesla V100 speculative decoding, DSpark on vs off). Concept C: abstract memory-boundary motif, amber stream contained inside a circular copper ring while cyan stream spills over the edge into dark space; negative space top-left. Return VERDICT: PASS or VERDICT: FAIL on the first line, then <=60 words. Check only what is visible: no readable text/letters/numbers/logos/watermarks/pseudo-text, no people, no computer hardware/branded GPU, clean composition suitable for a 1280x720 cover crop, no artifacts/blur/banding. Do not invent defects."
+    }
+  ]
+}

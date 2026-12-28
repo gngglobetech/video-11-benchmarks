@@ -1,0 +1,130 @@
+{
+  "final_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "bit_rate": "409360",
+        "nb_frames": "24653"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "bit_rate": "191111",
+        "nb_frames": "38522"
+      }
+    ],
+    "format": {
+      "duration": "821.774417",
+      "size": "62588701",
+      "bit_rate": "609302"
+    }
+  },
+  "stream_checks": {
+    "video_1920x1080": true,
+    "fps_30": true,
+    "h264": true,
+    "aac": true,
+    "audio_48000": true,
+    "audio_stereo": true,
+    "video_frames_match": true,
+    "duration_matches_timeline_within_0p15": true,
+    "no_silent_gap_over_3s": true,
+    "srt_coverage_100": true,
+    "cards_22_fresh_exist": true,
+    "chapter_starts_contiguous": true,
+    "wpm_all_chapters_135_155": true,
+    "tts_speed_1p0_1p15": true,
+    "narration_22_paragraphs": true,
+    "manifest_chunks_22": true,
+    "per_chapter_levels_present": true,
+    "no_clipping": true,
+    "chapter_means_uniform_within_3db": true
+  },
+  "chapter_levels": [
+    {
+      "chapter": "coldopen",
+      "file": "vo-coldopen.wav",
+      "mean_db": -27.5,
+      "max_db": -5.4
+    },
+    {
+      "chapter": "controversy",
+      "file": "vo-controversy.wav",
+      "mean_db": -27.6,
+      "max_db": -3.4
+    },
+    {
+      "chapter": "method",
+      "file": "vo-method.wav",
+      "mean_db": -27.6,
+      "max_db": -5.4
+    },
+    {
+      "chapter": "ab",
+      "file": "vo-ab.wav",
+      "mean_db": -27.5,
+      "max_db": -4.8
+    },
+    {
+      "chapter": "verdict",
+      "file": "vo-verdict.wav",
+      "mean_db": -27.6,
+      "max_db": -4.2
+    },
+    {
+      "chapter": "traffic",
+      "file": "vo-traffic.wav",
+      "mean_db": -27.5,
+      "max_db": -4.5
+    },
+    {
+      "chapter": "boundary",
+      "file": "vo-boundary.wav",
+      "mean_db": -27.8,
+      "max_db": -5.6
+    },
+    {
+      "chapter": "caveats",
+      "file": "vo-caveats.wav",
+      "mean_db": -27.6,
+      "max_db": -6.0
+    },
+    {
+      "chapter": "gap",
+      "file": "vo-gap.wav",
+      "mean_db": -27.6,
+      "max_db": -3.8
+    }
+  ],
+  "final_audio_level": {
+    "mean_db": -30.6,
+    "max_db": -6.3,
+    "exit": 0
+  },
+  "srt_audit": {
+    "source": "render-transcript-ep11.json",
+    "whisper_segments": 273,
+    "cues": 273,
+    "video_duration_s": 821.774,
+    "transcript_duration_s": 821.774,
+    "srt_end_s": 821.774,
+    "coverage_s": 821.774,
+    "coverage_pct": 100.0,
+    "gaps": 0,
+    "overlaps": 0,
+    "max_lines_per_cue": 2,
+    "srt_path": "repo\\05-exports\\video-11-draft-v1.srt"
+  },
+  "timeline_total_s": 821.7744,
+  "max_narration_silence_s": 1.0
+}

@@ -1,0 +1,23 @@
+title-open             boxes= 16 overflow=0 overlaps=0 bytes=118166
+claim-map              boxes= 37 overflow=0 overlaps=0 bytes=165290
+x-spill-case           boxes= 30 overflow=0 overlaps=0 bytes=173579
+claims-vs-boundary     boxes= 27 overflow=0 overlaps=0 bytes=186581
+rig-sheet              boxes= 51 overflow=0 overlaps=0 bytes=167527
+method-ab              boxes= 28 overflow=0 overlaps=0 bytes=177608
+ab-table-core          boxes= 36 overflow=0 overlaps=0 bytes=138032
+ab-table-context       boxes= 51 overflow=0 overlaps=0 bytes=152383
+ab-acceptance-vram     boxes= 35 overflow=0 overlaps=0 bytes=203514
+decode-delta           boxes= 29 overflow=0 overlaps=0 bytes=129219
+draft-counts           boxes= 38 overflow=0 overlaps=0 bytes=165435
+verdict-conditional    boxes= 26 overflow=0 overlaps=0 bytes=145838
+meter-daily            boxes= 74 overflow=0 overlaps=0 bytes=156714
+server-log             boxes= 31 overflow=0 overlaps=0 bytes=155148
+engine-dspark          boxes= 24 overflow=0 overlaps=0 bytes=147439
+boundary-fits-spills   boxes= 22 overflow=0 overlaps=0 bytes=176690
+limits-map             boxes= 24 overflow=0 overlaps=0 bytes=165613
+caveats-method         boxes= 12 overflow=0 overlaps=0 bytes=113136
+caveats-limits         boxes= 17 overflow=0 overlaps=0 bytes=148433
+gap-pricing            boxes= 32 overflow=0 overlaps=0 bytes=137182
+gap-receipt            boxes= 33 overflow=0 overlaps=0 bytes=165836
+gap-endcard            boxes= 24 overflow=0 overlaps=0 bytes=154978
+TOTAL cards=22 boxes=697 overflow_cards=0 overlap_cards=0

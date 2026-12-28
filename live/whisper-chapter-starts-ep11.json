@@ -1,0 +1,117 @@
+{
+  "source": "render-transcript-ep11.json (final render exact PCM audio.wav, 273 segs) + chapter-whisper-ep11/*.json + vo WAV onset scan",
+  "method": "Chapters/cards stay on measured Kokoro chunk placements. Full-transcript Whisper segment starts are coarse ASR boundaries; the verdict delta +0.63 s comes from the previous ab segment (\"Full spreads...\" at 340.88-343.60) spanning the chapter breath, not a late audio start. Chapter-local Whisper segments all start 0.0 s; measured chunk speech onset ~0.05 s lead silence.",
+  "chapters": [
+    {
+      "chapter": "coldopen",
+      "planned_start_s": 0.0,
+      "planned_hms": "0:00",
+      "chapter_local_whisper_first_start_s": 0.0,
+      "chapter_wav_onset_s": 0.05,
+      "full_transcript_first_segment_start_s": 0.0,
+      "full_transcript_delta_s": 0.0,
+      "full_transcript_first_text": "Speculative decoding is sold as the easy speed up",
+      "full_transcript_hms": "0:00",
+      "card_starts_kept_measured_chunk_placements": true
+    },
+    {
+      "chapter": "controversy",
+      "planned_start_s": 65.6482,
+      "planned_hms": "1:06",
+      "chapter_local_whisper_first_start_s": 0.0,
+      "chapter_wav_onset_s": 0.05,
+      "full_transcript_first_segment_start_s": 65.64,
+      "full_transcript_delta_s": -0.01,
+      "full_transcript_first_text": "The counter evidence is a controlled A versus B servicy.",
+      "full_transcript_hms": "1:06",
+      "card_starts_kept_measured_chunk_placements": true
+    },
+    {
+      "chapter": "method",
+      "planned_start_s": 158.3816,
+      "planned_hms": "2:38",
+      "chapter_local_whisper_first_start_s": 0.0,
+      "chapter_wav_onset_s": 0.05,
+      "full_transcript_first_segment_start_s": 158.46,
+      "full_transcript_delta_s": 0.08,
+      "full_transcript_first_text": "Setup gets one short beat, not an install tutorial.",
+      "full_transcript_hms": "2:38",
+      "card_starts_kept_measured_chunk_placements": true
+    },
+    {
+      "chapter": "ab",
+      "planned_start_s": 234.6563,
+      "planned_hms": "3:55",
+      "chapter_local_whisper_first_start_s": 0.0,
+      "chapter_wav_onset_s": 0.055,
+      "full_transcript_first_segment_start_s": 234.7,
+      "full_transcript_delta_s": 0.04,
+      "full_transcript_first_text": "Here is the raw fits VRM table.",
+      "full_transcript_hms": "3:55",
+      "card_starts_kept_measured_chunk_placements": true
+    },
+    {
+      "chapter": "verdict",
+      "planned_start_s": 342.9691,
+      "planned_hms": "5:43",
+      "chapter_local_whisper_first_start_s": 0.0,
+      "chapter_wav_onset_s": 0.05,
+      "full_transcript_first_segment_start_s": 343.6,
+      "full_transcript_delta_s": 0.63,
+      "full_transcript_first_text": "The FITS VRAM verdict is yes.",
+      "full_transcript_hms": "5:44",
+      "card_starts_kept_measured_chunk_placements": true
+    },
+    {
+      "chapter": "traffic",
+      "planned_start_s": 447.0825,
+      "planned_hms": "7:27",
+      "chapter_local_whisper_first_start_s": 0.0,
+      "chapter_wav_onset_s": 0.05,
+      "full_transcript_first_segment_start_s": 447.12,
+      "full_transcript_delta_s": 0.04,
+      "full_transcript_first_text": "Production traffic is fresh at capture time, not recycled.",
+      "full_transcript_hms": "7:27",
+      "card_starts_kept_measured_chunk_placements": true
+    },
+    {
+      "chapter": "boundary",
+      "planned_start_s": 558.8483,
+      "planned_hms": "9:19",
+      "chapter_local_whisper_first_start_s": 0.0,
+      "chapter_wav_onset_s": 0.05,
+      "full_transcript_first_segment_start_s": 558.88,
+      "full_transcript_delta_s": 0.03,
+      "full_transcript_first_text": "The honest boundary is memory.",
+      "full_transcript_hms": "9:19",
+      "card_starts_kept_measured_chunk_placements": true
+    },
+    {
+      "chapter": "caveats",
+      "planned_start_s": 642.2291,
+      "planned_hms": "10:42",
+      "chapter_local_whisper_first_start_s": 0.0,
+      "chapter_wav_onset_s": 0.05,
+      "full_transcript_first_segment_start_s": 642.24,
+      "full_transcript_delta_s": 0.01,
+      "full_transcript_first_text": "Method caveats.",
+      "full_transcript_hms": "10:42",
+      "card_starts_kept_measured_chunk_placements": true
+    },
+    {
+      "chapter": "gap",
+      "planned_start_s": 702.9545,
+      "planned_hms": "11:43",
+      "chapter_local_whisper_first_start_s": 0.0,
+      "chapter_wav_onset_s": 0.05,
+      "full_transcript_first_segment_start_s": 703.02,
+      "full_transcript_delta_s": 0.07,
+      "full_transcript_first_text": "The gap starts with model distance.",
+      "full_transcript_hms": "11:43",
+      "card_starts_kept_measured_chunk_placements": true
+    }
+  ],
+  "all_full_transcript_deltas_le_0p10_except_coarse_boundary": true,
+  "rounded_stamps_match_except_verdict_coarse_boundary": false,
+  "note": "Rounded chapter stamps (chapter-timestamps.md) use measured audio placements: 0:00/1:06/2:38/3:55/5:43/7:27/9:19/10:42/11:43, runtime 13:42."
+}

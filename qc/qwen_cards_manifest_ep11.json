@@ -1,0 +1,116 @@
+{
+  "model": "qwen3-vl-8b-instruct",
+  "max_tokens": 420,
+  "items": [
+    {
+      "name": "title-open",
+      "image": "/home/owner/ep11-qc/cards/title-open.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'title-open'. Expected content: Title card: question lines 'DOES SPECULATIVE DECODING' / 'REALLY SPEED UP TESLA V100?', subtitle 'I tested DSpark ON vs OFF...', panels ON 78.0 tok/s, OFF 39.1 tok/s, verdict line 'Fits VRAM: faster decode. Spill VRAM: X measured −18%.', rig line 8× Tesla V100 176 GiB, Project Maya v1.2.43 dsv4-1214. No clipping/collisions. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "claim-map",
+      "image": "/home/owner/ep11-qc/cards/claim-map.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'claim-map'. Expected content: Mechanism diagram: 4 boxes DRAFT / VERIFY / COMMIT / BOUNDARY with arrows; bottom panels 'WHAT THE TEST ISOLATES' (only --dspark on vs off; prompt lookup stays on both arms) and 'WHAT WE DID NOT RUN' (no spill probe; no Qwen4 MTP arm; UNVERIFIED); footer/bottom line. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "x-spill-case",
+      "image": "/home/owner/ep11-qc/cards/x-spill-case.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'x-spill-case'. Expected content: External X spill case (NOT REPRODUCED LOCALLY): stats decode 20.7 → 17.0 tok/s −18%, prefill −12%, VRAM 7.5 GB, PR #4366 0 gain on Volta 20.7 vs 21.1; panels 'THE STATED CAUSE' (64GB, 2-bit, 3.3× expert bytes over PCIe 3.0/host RAM) and 'WHY THIS IS BOUNDARY EVIDENCE'; source line. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "claims-vs-boundary",
+      "image": "/home/owner/ep11-qc/cards/claims-vs-boundary.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'claims-vs-boundary'. Expected content: Table of marketing claims (Chinook 381 t/s; Lapilli 147 t/s; Qwen4 MTP claims; Our test Maya v1.2.43 dsv4-1214) plus stats 99.5–100% expert-cache hit and −18% external spill; panel OUR QUESTION; footer sources. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "rig-sheet",
+      "image": "/home/owner/ep11-qc/cards/rig-sheet.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'rig-sheet'. Expected content: Rig card: 8 GPU tiles GPU0-2 32 GB, GPU3-7 16 GB; VR 176 GiB; 56 threads; 503 GiB RAM; engine v1.2.43 dsv4-1214; config md5 03b4988f63d73c08ee92272df81ce5f5 and flags; service maya-ds4.service with --mcp-config; text legible inside panels. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "method-ab",
+      "image": "/home/owner/ep11-qc/cards/method-ab.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'method-ab'. Expected content: Method card: LIVE_DSPARK_ON vs DSPARK_OFF panels; official maya.py --bench panel; fixed API probe arm panel; nuance panel 'NUANCE TO KEEP VISIBLE' (prompt lookup stays on, isolates DSpark); footer clear. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "ab-table-core",
+      "image": "/home/owner/ep11-qc/cards/ab-table-core.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'ab-table-core'. Expected content: Core A/B table: Official structured topics 78.0 vs 39.1 +99.5%; Ordinary prose 46.9 vs 39.1 +20.0%; Code/structured 74.6 vs 39.9 +87.0%; Cold prefill 2K 669 vs 669 +0.0%; 8K 1,299 vs 1,298 +0.1%; summary tiles +99.5%, +20.0%, PREFILL FLAT. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "ab-table-context",
+      "image": "/home/owner/ep11-qc/cards/ab-table-context.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'ab-table-context'. Expected content: Long-context A/B table: 64K prompt_n 65,535 vs 65,534; 64K cold prefill 1,685.4 vs 1,682.7; cold decode 59.9 vs 42.2 +41.9%; cached repeat 65,534/65,535 vs 65,533/65,534; repeat read 36.9 ms TG 59.7 vs 36.8 ms TG 45.1; 256K prompt_n 262,143 vs 262,143; cold prefill 1,574.0 vs 1,571.9; cold decode 60.8 vs 44.2 +37.6%; cached repeat 262,142/262,143; repeat read 36.3 ms TG 60.9 vs 36.4 ms TG 44.3. Footer source. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "ab-acceptance-vram",
+      "image": "/home/owner/ep11-qc/cards/ab-acceptance-vram.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'ab-acceptance-vram'. Expected content: Acceptance/VRAM card: ON 543/693 78.35% drafts kept, DSpark 543 of 693; OFF DSpark 0/0 lookup 17/50 = 34.0%; VRAM used 170,486 vs 170,440 MiB (46 MiB), 171,516 vs 171,406 MiB after 256K (110 MiB), drafter 2.54 GB on GPU0 both arms; cold starts 265/265 official, 268/267 probe; medians/spreads panel. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "decode-delta",
+      "image": "/home/owner/ep11-qc/cards/decode-delta.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'decode-delta'. Expected content: Bar chart: decode ON vs OFF for Official structured 78.0/39.1 +99.5%, Code 74.6/39.9 +87.0%, 64K 59.9/42.2 +41.9%, 256K 60.8/44.2 +37.6%, Ordinary 46.9/39.1 +20.0%; prefill flat panel 669/669, 1,299/1,298, 1,685/1,683, 1,574/1,572; bars/labels legible, no clipping. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "draft-counts",
+      "image": "/home/owner/ep11-qc/cards/draft-counts.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'draft-counts'. Expected content: Draft acceptance table: Official structured DSpark 543/693 78.35%, OFF lookup 17/50 34.0%; Code 505/626 80.67%, OFF lookup 19/46 41.3%; Ordinary 292/472 61.86%, OFF 3/17 17.7%; Long-context 597/732 81.56%, OFF 343/556 61.7%; Official ON all drafts 543/693 78.35%, lookup offered 0; panels READ THE FIELD and WHY ACCEPTANCE MATTERS. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "verdict-conditional",
+      "image": "/home/owner/ep11-qc/cards/verdict-conditional.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'verdict-conditional'. Expected content: Verdict card: big 'YES — WHEN IT FITS', subtitle gains +20% to +99.5%, prefill unchanged; panels WHEN IT PAYS, WHEN IT CAN LOSE (−18% external spill, 7.5GB), NOT A FREE TOGGLE; bottom line conditional acceptance/memory. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "meter-daily",
+      "image": "/home/owner/ep11-qc/cards/meter-daily.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'meter-daily'. Expected content: Meter card: tiles 2,873 requests, 755,650,036 prompt tokens, 3,294,665 output, 10.97 days; daily table 10 rows Dec-16..Dec-27 (requests 1,143,211,438,789,358,373,44,7,509; cached 0.00..99.24..96.62); note uncached 32,767,968 tokens, peak bands zero, meter never reset. Text legible, table rows no collisions. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "server-log",
+      "image": "/home/owner/ep11-qc/cards/server-log.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'server-log'. Expected content: Server log card: tiles 61.4 median, 31.0 p10, 81.1 p90, 100.0% cache median, 266 s cold; facts panel 362 parsed, 3 conversations, no current waits, finish reasons; verbatim line '22:11:16 [maya] done: 1509 tokens in 376 s (60.6 tok/s) (stop, cancel=False), expert cache 100.0% hit'; bottom line max prompt 444,904 req 1. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "engine-dspark",
+      "image": "/home/owner/ep11-qc/cards/engine-dspark.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'engine-dspark'. Expected content: Engine log card: tiles 344 summaries, DSpark 74.13% 312,670/421,789, all drafts 74.83% 342,687/457,957, lookup 82.99% 30,017/36,168; verbatim long request line prompt 444,904 tokens = 0 reused + 444,904 read in 350,695 ms (1,268.6 tok/s), 1,509 generated in 24,910 ms (60.58 tok/s... drafts 1,067 of 1,339 kept, DSpark 1,026 of 1,271, lookup 41 of 68); text must fit and be legible. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "boundary-fits-spills",
+      "image": "/home/owner/ep11-qc/cards/boundary-fits-spills.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'boundary-fits-spills'. Expected content: Boundary comparison: X 64 GB spill case −18% decode, prefill −12%, 7.5 GB wasted, 3.3× expert bytes; our 176 GiB fits case +20% → +99.5% decode, prefill flat; VRAM free short 7,772 vs 7,818, long 6,742 vs 6,852; summary lines capacity line. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "limits-map",
+      "image": "/home/owner/ep11-qc/cards/limits-map.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'limits-map'. Expected content: Limits table: slots 3, context 1,048,576, engram RAM pinned 16 threads, DSpark modes (off disables drafting not loading; drafter 2.54 GB), Qwen4 arm config exists but UNVERIFIED/owner declined MTP arm, lookup stays on; footer docs. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "caveats-method",
+      "image": "/home/owner/ep11-qc/cards/caveats-method.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'caveats-method'. Expected content: Method caveats: six numbered panels covering official bench vs HTTP probes, same prompts/settings, lookup stays on, one window per arm/3 answers, no quality claim; footer. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "caveats-limits",
+      "image": "/home/owner/ep11-qc/cards/caveats-limits.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'caveats-limits'. Expected content: Limits caveats: six numbered panels covering shared rig/OpenCode traffic, paid API tok/s unpublished, power estimates not invoices, no spill probe/Qwen arm, one engine/quant/prompt set, split owner window + restore; footer. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "gap-pricing",
+      "image": "/home/owner/ep11-qc/cards/gap-pricing.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'gap-pricing'. Expected content: Gap pricing card: Gap 0 same checkpoint deepseek-flash = DeepSeek-V4.1-Flash-1214, concurrency 2,500 vs 3 local slots, 1M context/384K output; price table cache hit $0.003/$0.006, miss $0.15/$0.30, output $0.60/$1.20; note peak hours + paid API tok/s not published; sources. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "gap-receipt",
+      "image": "/home/owner/ep11-qc/cards/gap-receipt.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'gap-receipt'. Expected content: Gap receipt card: table API off-peak $9.06, peak $18.12, power 300W idle $11.85, live idle 352.46W $13.92, 667W bench $26.34; verdict local not cheaper off-peak, peak depends load; what DSpark changes; footer; all text legible inside panels. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    },
+    {
+      "name": "gap-endcard",
+      "image": "/home/owner/ep11-qc/cards/gap-endcard.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for FRESH 1920x1080 typeset VIDEO 11 card 'gap-endcard'. Expected content: End card: MODEL GAP 0, same checkpoint gap did not shrink; tiles +99.5%, +20.0%, FLAT, 3 vs 2500; bottom lines same model/different economics, verdict, external boundary, next step review gate. Return VERDICT: PASS or VERDICT: FAIL on first line, then <=55 words. Check only visible: all text legible at 100% and readable when scaled, spelled correctly, no clipping/overflow/collisions/duplicate overlapping text, text inside panels/canvas, footer not covered; no garbled pseudo-text, no artifacts. Do not invent defects."
+    }
+  ]
+}

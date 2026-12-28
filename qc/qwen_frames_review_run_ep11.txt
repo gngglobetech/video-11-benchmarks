@@ -1,0 +1,19 @@
+
+===== frame-sheet-1 elapsed=1.85s usage={'completion_tokens': 56, 'prompt_tokens': 1573, 'total_tokens': 1629, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS  
+All four tiles show expected fresh ep11 cards. Text legible, key numbers/spellings correct. No artifacts, stretching, or reused cards. No tofu/clipping. Matches expected content and timing. All visible elements conform to specification.
+wrote /tmp/qwen_ep11_frames_frame-sheet-1.json
+
+===== frame-sheet-2 elapsed=2.23s usage={'completion_tokens': 90, 'prompt_tokens': 1562, 'total_tokens': 1652, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+Sheet PASS: All four tiles show expected fresh ep11 cards. Text legible at half-size. Key numbers/spellings correct. No artifacts, stretching, or reused cards. No tofu/clipping. Acceptance, VRAM, draft counts, and table context match expected specs. All visible data consistent with method-ab, ab-table-context, ab-acceptance-vram, and draft-counts cards.
+wrote /tmp/qwen_ep11_frames_frame-sheet-2.json
+
+===== frame-sheet-3 elapsed=2.13s usage={'completion_tokens': 77, 'prompt_tokens': 1637, 'total_tokens': 1714, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS. All four tiles show expected fresh ep11 cards with legible text, correct numbers, no tofu/clipping, no artifacts, no reused cards. Top-left: “YES — WHEN IT FITS” correct. Top-right: server log stats accurate. Bottom-left: engine summaries match. Bottom-right: boundary card values correct. No defects visible.
+wrote /tmp/qwen_ep11_frames_frame-sheet-3.json
+
+===== frame-sheet-4 elapsed=1.79s usage={'completion_tokens': 61, 'prompt_tokens': 1525, 'total_tokens': 1586, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All four tiles show expected fresh ep11 cards with legible text, correct key numbers/spellings, no tofu/clipping, no artifacts or reused cards. No visible defects. Text fully readable at half-size. All expected content matches frame metadata and visual integrity.
+wrote /tmp/qwen_ep11_frames_frame-sheet-4.json

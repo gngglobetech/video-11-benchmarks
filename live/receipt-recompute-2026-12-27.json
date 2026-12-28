@@ -1,0 +1,227 @@
+{
+  "captured_at_host": "2026-12-27 22:11:18 EST",
+  "since_epoch": 1797479579.6127422,
+  "since_iso_utc": "2026-12-17T03:52:59.612742+00:00",
+  "elapsed_days": 10.97,
+  "elapsed_hours": 263.3,
+  "requests": 2873,
+  "uncached_input_cache_miss": 32767968,
+  "cached_input_cache_hit": 722882068,
+  "prompt_total": 755650036,
+  "cached_pct": 95.66,
+  "output": 3294665,
+  "avg_prompt_per_request": 263017.8,
+  "avg_output_per_request": 1146.8,
+  "peak_bands_nonzero": false,
+  "peak_bands": {
+    "input": 0,
+    "cached": 0,
+    "output": 0,
+    "requests": 0
+  },
+  "rates_usd_per_mtok": {
+    "off_peak": {
+      "hit": 0.003,
+      "miss": 0.15,
+      "out": 0.6
+    },
+    "peak": {
+      "hit": 0.006,
+      "miss": 0.3,
+      "out": 1.2
+    }
+  },
+  "api_bill_off_peak": {
+    "hit_usd": 2.1686,
+    "miss_usd": 4.9152,
+    "output_usd": 1.9768,
+    "total_usd": 9.0606,
+    "total_usd_2dp": 9.06
+  },
+  "api_bill_peak": {
+    "hit_usd": 4.3373,
+    "miss_usd": 9.8304,
+    "output_usd": 3.9536,
+    "total_usd": 18.1213,
+    "total_usd_2dp": 18.12
+  },
+  "electricity": {
+    "idle_300w_usd": 11.8487,
+    "bench_667w_usd": 26.3437,
+    "idle_300w_usd_2dp": 11.85,
+    "bench_667w_usd_2dp": 26.34,
+    "live_idle_snapshot_w_gpus_only": 352.46,
+    "live_idle_snapshot_usd": 13.9207,
+    "live_idle_snapshot_usd_2dp": 13.92
+  },
+  "power_basis": {
+    "bench_w": 667,
+    "idle_w": 300,
+    "usd_per_kwh": 0.15,
+    "source": "06-benchmarks/video-04/RESULTS.md / PROJECT-STATE changelog 32 (measured 8-card mixed rig, GPUs-only) + stated $0.15/kWh",
+    "honesty": "GPUs-only; excludes host CPU/RAM/fans; rig shared; range not invoice; live idle snapshot is GPUs-only reading at capture"
+  },
+  "daily_aggregated": [
+    {
+      "day": "2026-12-16",
+      "requests": 1,
+      "prompt": 36,
+      "cached": 0,
+      "uncached": 36,
+      "cached_pct": 0.0,
+      "output": 18,
+      "clients": [
+        "curl"
+      ]
+    },
+    {
+      "day": "2026-12-17",
+      "requests": 143,
+      "prompt": 25988418,
+      "cached": 25155059,
+      "uncached": 833359,
+      "cached_pct": 96.79,
+      "output": 154311,
+      "clients": [
+        "curl",
+        "opencode"
+      ]
+    },
+    {
+      "day": "2026-12-19",
+      "requests": 211,
+      "prompt": 28755270,
+      "cached": 11603679,
+      "uncached": 17151591,
+      "cached_pct": 40.35,
+      "output": 343910,
+      "clients": [
+        "web",
+        "opencode"
+      ]
+    },
+    {
+      "day": "2026-12-20",
+      "requests": 438,
+      "prompt": 152432488,
+      "cached": 145612241,
+      "uncached": 6820247,
+      "cached_pct": 95.53,
+      "output": 562624,
+      "clients": [
+        "opencode",
+        "Python-urllib"
+      ]
+    },
+    {
+      "day": "2026-12-21",
+      "requests": 789,
+      "prompt": 233397248,
+      "cached": 231615657,
+      "uncached": 1781591,
+      "cached_pct": 99.24,
+      "output": 975832,
+      "clients": [
+        "opencode",
+        "curl",
+        "Python-urllib"
+      ]
+    },
+    {
+      "day": "2026-12-22",
+      "requests": 358,
+      "prompt": 126778123,
+      "cached": 124804968,
+      "uncached": 1973155,
+      "cached_pct": 98.44,
+      "output": 461092,
+      "clients": [
+        "opencode",
+        "Python-urllib"
+      ]
+    },
+    {
+      "day": "2026-12-23",
+      "requests": 373,
+      "prompt": 96134733,
+      "cached": 94999066,
+      "uncached": 1135667,
+      "cached_pct": 98.82,
+      "output": 158448,
+      "clients": [
+        "opencode"
+      ]
+    },
+    {
+      "day": "2026-12-24",
+      "requests": 44,
+      "prompt": 5249606,
+      "cached": 5112909,
+      "uncached": 136697,
+      "cached_pct": 97.4,
+      "output": 84832,
+      "clients": [
+        "opencode",
+        "curl"
+      ]
+    },
+    {
+      "day": "2026-12-26",
+      "requests": 7,
+      "prompt": 866,
+      "cached": 77,
+      "uncached": 789,
+      "cached_pct": 8.89,
+      "output": 491,
+      "clients": [
+        "opencode",
+        "curl",
+        "web"
+      ]
+    },
+    {
+      "day": "2026-12-27",
+      "requests": 509,
+      "prompt": 86913248,
+      "cached": 83978412,
+      "uncached": 2934836,
+      "cached_pct": 96.62,
+      "output": 553107,
+      "clients": [
+        "opencode",
+        "Python-urllib",
+        "curl"
+      ]
+    }
+  ],
+  "daily_sum_requests": 2873,
+  "daily_sum_prompt": 755650036,
+  "daily_sum_cached": 722882068,
+  "daily_sum_output": 3294665,
+  "concurrency_local_slots": 3,
+  "concurrency_api_limit": 2500,
+  "model_identity": {
+    "local_load_name": "dsv4-1214",
+    "local_model_label": "DeepSeek V4.1 1214 · Maya-S",
+    "engine_version": "1.2.43",
+    "official_model_id": "deepseek-flash",
+    "official_model_version": "DeepSeek-V4.1-Flash-1214",
+    "official_pricing_url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "official_rate_limit_url": "https://api-docs.deepseek.com/quick_start/rate_limit"
+  },
+  "api_throughput_published": false,
+  "gap_summary": {
+    "model_gap": 0,
+    "same_checkpoint": true,
+    "off_peak_api_usd": 9.06,
+    "peak_api_usd": 18.12,
+    "idle_power_usd": 11.85,
+    "bench_power_usd": 26.34,
+    "live_idle_snapshot_w": 352.46,
+    "live_idle_snapshot_usd": 13.92,
+    "concurrency_ratio": "3 local slots vs 2500 published API concurrency",
+    "note": "Calculations, not invoices; local power range brackets the API bill; paid API tok/s not published."
+  },
+  "captured_at_epoch": 1798427478.1110141,
+  "captured_at_iso_utc": "2026-12-28T03:11:18.111014+00:00"
+}

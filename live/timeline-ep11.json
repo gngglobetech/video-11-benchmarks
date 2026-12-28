@@ -1,0 +1,1079 @@
+{
+  "stamp": "2026-12-28",
+  "episode": "VIDEO 11 speculative decoding on Tesla V100 - DeepSeek DSpark ON vs OFF",
+  "basis": "measured Kokoro chunk durations (ffprobe) + natural gaps; Whisper measured starts recorded in live/whisper-chapter-starts-ep11.json after transcription",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "natural_gap_s": 0.25,
+  "chapter_gap_s": 0.4,
+  "end_hold_s": 1.0,
+  "total_s": 821.7744,
+  "total_hms": "13:42",
+  "total_words": 1892,
+  "overall_wpm_speech_only": 139.4,
+  "max_narration_silence_s": 1.0,
+  "chapters": [
+    {
+      "key": "coldopen",
+      "title": "1. Cold open — the claim",
+      "start_s": 0.0,
+      "vo_end_s": 65.2482,
+      "end_s": 65.6482,
+      "span_s": 65.6482,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 0.0,
+          "end_s": 30.8895
+        },
+        {
+          "idx": 2,
+          "start_s": 31.1395,
+          "end_s": 65.2482
+        }
+      ],
+      "cards": [
+        "title-open",
+        "claim-map"
+      ],
+      "speed": 1.15,
+      "wpm": 146.8,
+      "words": 159,
+      "vo_sum_s": 64.998,
+      "tts_speed_used": 1.15
+    },
+    {
+      "key": "controversy",
+      "title": "2. The controversy",
+      "start_s": 65.6482,
+      "vo_end_s": 157.9816,
+      "end_s": 158.3816,
+      "span_s": 92.7334,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 65.6482,
+          "end_s": 111.4162
+        },
+        {
+          "idx": 2,
+          "start_s": 111.6662,
+          "end_s": 157.9816
+        }
+      ],
+      "cards": [
+        "x-spill-case",
+        "claims-vs-boundary"
+      ],
+      "speed": 1.15,
+      "wpm": 136.2,
+      "words": 209,
+      "vo_sum_s": 92.083,
+      "tts_speed_used": 1.15
+    },
+    {
+      "key": "method",
+      "title": "3. Rig, version & method",
+      "start_s": 158.3816,
+      "vo_end_s": 234.2563,
+      "end_s": 234.6563,
+      "span_s": 76.2747,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 158.3816,
+          "end_s": 190.3709
+        },
+        {
+          "idx": 2,
+          "start_s": 190.6209,
+          "end_s": 234.2563
+        }
+      ],
+      "cards": [
+        "rig-sheet",
+        "method-ab"
+      ],
+      "speed": 1.15,
+      "wpm": 136.5,
+      "words": 172,
+      "vo_sum_s": 75.625,
+      "tts_speed_used": 1.15
+    },
+    {
+      "key": "ab",
+      "title": "4. Raw A/B table — what changed",
+      "start_s": 234.6563,
+      "vo_end_s": 342.5691,
+      "end_s": 342.9691,
+      "span_s": 108.3128,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 234.6563,
+          "end_s": 264.7088
+        },
+        {
+          "idx": 2,
+          "start_s": 264.9588,
+          "end_s": 300.0296
+        },
+        {
+          "idx": 3,
+          "start_s": 300.2796,
+          "end_s": 342.5691
+        }
+      ],
+      "cards": [
+        "ab-table-core",
+        "ab-table-context",
+        "ab-acceptance-vram"
+      ],
+      "speed": 1.15,
+      "wpm": 139.6,
+      "words": 250,
+      "vo_sum_s": 107.413,
+      "tts_speed_used": 1.15
+    },
+    {
+      "key": "verdict",
+      "title": "5. Where it wins or loses — the verdict",
+      "start_s": 342.9691,
+      "vo_end_s": 446.6825,
+      "end_s": 447.0825,
+      "span_s": 104.1134,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 342.9691,
+          "end_s": 374.0282
+        },
+        {
+          "idx": 2,
+          "start_s": 374.2782,
+          "end_s": 409.4442
+        },
+        {
+          "idx": 3,
+          "start_s": 409.6942,
+          "end_s": 446.6825
+        }
+      ],
+      "cards": [
+        "decode-delta",
+        "draft-counts",
+        "verdict-conditional"
+      ],
+      "speed": 1.15,
+      "wpm": 143.0,
+      "words": 246,
+      "vo_sum_s": 103.213,
+      "tts_speed_used": 1.15
+    },
+    {
+      "key": "traffic",
+      "title": "6. Real-use traffic — fresh logs",
+      "start_s": 447.0825,
+      "vo_end_s": 558.4483,
+      "end_s": 558.8483,
+      "span_s": 111.7658,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 447.0825,
+          "end_s": 479.8688
+        },
+        {
+          "idx": 2,
+          "start_s": 480.1188,
+          "end_s": 512.6908
+        },
+        {
+          "idx": 3,
+          "start_s": 512.9408,
+          "end_s": 558.4483
+        }
+      ],
+      "cards": [
+        "meter-daily",
+        "server-log",
+        "engine-dspark"
+      ],
+      "speed": 1.15,
+      "wpm": 139.1,
+      "words": 257,
+      "vo_sum_s": 110.866,
+      "tts_speed_used": 1.15
+    },
+    {
+      "key": "boundary",
+      "title": "7. Boundary condition",
+      "start_s": 558.8483,
+      "vo_end_s": 641.8291,
+      "end_s": 642.2291,
+      "span_s": 83.3808,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 558.8483,
+          "end_s": 607.8011
+        },
+        {
+          "idx": 2,
+          "start_s": 608.0511,
+          "end_s": 641.8291
+        }
+      ],
+      "cards": [
+        "boundary-fits-spills",
+        "limits-map"
+      ],
+      "speed": 1.15,
+      "wpm": 136.3,
+      "words": 188,
+      "vo_sum_s": 82.731,
+      "tts_speed_used": 1.15
+    },
+    {
+      "key": "caveats",
+      "title": "8. Caveats",
+      "start_s": 642.2291,
+      "vo_end_s": 702.5545,
+      "end_s": 702.9545,
+      "span_s": 60.7254,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 642.2291,
+          "end_s": 672.4313
+        },
+        {
+          "idx": 2,
+          "start_s": 672.6813,
+          "end_s": 702.5545
+        }
+      ],
+      "cards": [
+        "caveats-method",
+        "caveats-limits"
+      ],
+      "speed": 1.15,
+      "wpm": 136.8,
+      "words": 137,
+      "vo_sum_s": 60.075,
+      "tts_speed_used": 1.15
+    },
+    {
+      "key": "gap",
+      "title": "9. the Gap",
+      "start_s": 702.9545,
+      "vo_end_s": 820.7744,
+      "end_s": 821.7744,
+      "span_s": 118.8199,
+      "gap_after_s": 1.0,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 702.9545,
+          "end_s": 736.3824
+        },
+        {
+          "idx": 2,
+          "start_s": 736.6324,
+          "end_s": 779.3849
+        },
+        {
+          "idx": 3,
+          "start_s": 779.6349,
+          "end_s": 820.7744
+        }
+      ],
+      "cards": [
+        "gap-pricing",
+        "gap-receipt",
+        "gap-endcard"
+      ],
+      "speed": 1.15,
+      "wpm": 140.1,
+      "words": 274,
+      "vo_sum_s": 117.32,
+      "tts_speed_used": 1.15
+    }
+  ],
+  "card_segments": [
+    {
+      "chapter": "coldopen",
+      "paragraph": 1,
+      "card": "title-open",
+      "t0": 0.0,
+      "t1": 31.1395,
+      "dur_s": 31.1395
+    },
+    {
+      "chapter": "coldopen",
+      "paragraph": 2,
+      "card": "claim-map",
+      "t0": 31.1395,
+      "t1": 65.6482,
+      "dur_s": 34.5087
+    },
+    {
+      "chapter": "controversy",
+      "paragraph": 1,
+      "card": "x-spill-case",
+      "t0": 65.6482,
+      "t1": 111.6662,
+      "dur_s": 46.018
+    },
+    {
+      "chapter": "controversy",
+      "paragraph": 2,
+      "card": "claims-vs-boundary",
+      "t0": 111.6662,
+      "t1": 158.3816,
+      "dur_s": 46.7154
+    },
+    {
+      "chapter": "method",
+      "paragraph": 1,
+      "card": "rig-sheet",
+      "t0": 158.3816,
+      "t1": 190.6209,
+      "dur_s": 32.2393
+    },
+    {
+      "chapter": "method",
+      "paragraph": 2,
+      "card": "method-ab",
+      "t0": 190.6209,
+      "t1": 234.6563,
+      "dur_s": 44.0354
+    },
+    {
+      "chapter": "ab",
+      "paragraph": 1,
+      "card": "ab-table-core",
+      "t0": 234.6563,
+      "t1": 264.9588,
+      "dur_s": 30.3025
+    },
+    {
+      "chapter": "ab",
+      "paragraph": 2,
+      "card": "ab-table-context",
+      "t0": 264.9588,
+      "t1": 300.2796,
+      "dur_s": 35.3208
+    },
+    {
+      "chapter": "ab",
+      "paragraph": 3,
+      "card": "ab-acceptance-vram",
+      "t0": 300.2796,
+      "t1": 342.9691,
+      "dur_s": 42.6895
+    },
+    {
+      "chapter": "verdict",
+      "paragraph": 1,
+      "card": "decode-delta",
+      "t0": 342.9691,
+      "t1": 374.2782,
+      "dur_s": 31.3091
+    },
+    {
+      "chapter": "verdict",
+      "paragraph": 2,
+      "card": "draft-counts",
+      "t0": 374.2782,
+      "t1": 409.6942,
+      "dur_s": 35.416
+    },
+    {
+      "chapter": "verdict",
+      "paragraph": 3,
+      "card": "verdict-conditional",
+      "t0": 409.6942,
+      "t1": 447.0825,
+      "dur_s": 37.3883
+    },
+    {
+      "chapter": "traffic",
+      "paragraph": 1,
+      "card": "meter-daily",
+      "t0": 447.0825,
+      "t1": 480.1188,
+      "dur_s": 33.0363
+    },
+    {
+      "chapter": "traffic",
+      "paragraph": 2,
+      "card": "server-log",
+      "t0": 480.1188,
+      "t1": 512.9408,
+      "dur_s": 32.822
+    },
+    {
+      "chapter": "traffic",
+      "paragraph": 3,
+      "card": "engine-dspark",
+      "t0": 512.9408,
+      "t1": 558.8483,
+      "dur_s": 45.9075
+    },
+    {
+      "chapter": "boundary",
+      "paragraph": 1,
+      "card": "boundary-fits-spills",
+      "t0": 558.8483,
+      "t1": 608.0511,
+      "dur_s": 49.2028
+    },
+    {
+      "chapter": "boundary",
+      "paragraph": 2,
+      "card": "limits-map",
+      "t0": 608.0511,
+      "t1": 642.2291,
+      "dur_s": 34.178
+    },
+    {
+      "chapter": "caveats",
+      "paragraph": 1,
+      "card": "caveats-method",
+      "t0": 642.2291,
+      "t1": 672.6813,
+      "dur_s": 30.4522
+    },
+    {
+      "chapter": "caveats",
+      "paragraph": 2,
+      "card": "caveats-limits",
+      "t0": 672.6813,
+      "t1": 702.9545,
+      "dur_s": 30.2732
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 1,
+      "card": "gap-pricing",
+      "t0": 702.9545,
+      "t1": 736.6324,
+      "dur_s": 33.6779
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 2,
+      "card": "gap-receipt",
+      "t0": 736.6324,
+      "t1": 779.6349,
+      "dur_s": 43.0025
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 3,
+      "card": "gap-endcard",
+      "t0": 779.6349,
+      "t1": 821.7744,
+      "dur_s": 42.1395
+    }
+  ],
+  "audio_placements": [
+    {
+      "chapter": "coldopen",
+      "paragraph": 1,
+      "card": "title-open",
+      "global_start_s": 0.0,
+      "duration_s": 30.8895,
+      "global_end_s": 30.8895,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-coldopen-p01.wav"
+    },
+    {
+      "chapter": "coldopen",
+      "paragraph": 2,
+      "card": "claim-map",
+      "global_start_s": 31.1395,
+      "duration_s": 34.1087,
+      "global_end_s": 65.2482,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-coldopen-p02.wav"
+    },
+    {
+      "chapter": "controversy",
+      "paragraph": 1,
+      "card": "x-spill-case",
+      "global_start_s": 65.6482,
+      "duration_s": 45.768,
+      "global_end_s": 111.4162,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-controversy-p01.wav"
+    },
+    {
+      "chapter": "controversy",
+      "paragraph": 2,
+      "card": "claims-vs-boundary",
+      "global_start_s": 111.6662,
+      "duration_s": 46.3154,
+      "global_end_s": 157.9816,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-controversy-p02.wav"
+    },
+    {
+      "chapter": "method",
+      "paragraph": 1,
+      "card": "rig-sheet",
+      "global_start_s": 158.3816,
+      "duration_s": 31.9893,
+      "global_end_s": 190.3709,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-method-p01.wav"
+    },
+    {
+      "chapter": "method",
+      "paragraph": 2,
+      "card": "method-ab",
+      "global_start_s": 190.6209,
+      "duration_s": 43.6354,
+      "global_end_s": 234.2563,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-method-p02.wav"
+    },
+    {
+      "chapter": "ab",
+      "paragraph": 1,
+      "card": "ab-table-core",
+      "global_start_s": 234.6563,
+      "duration_s": 30.0525,
+      "global_end_s": 264.7088,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-ab-p01.wav"
+    },
+    {
+      "chapter": "ab",
+      "paragraph": 2,
+      "card": "ab-table-context",
+      "global_start_s": 264.9588,
+      "duration_s": 35.0708,
+      "global_end_s": 300.0296,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-ab-p02.wav"
+    },
+    {
+      "chapter": "ab",
+      "paragraph": 3,
+      "card": "ab-acceptance-vram",
+      "global_start_s": 300.2796,
+      "duration_s": 42.2895,
+      "global_end_s": 342.5691,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-ab-p03.wav"
+    },
+    {
+      "chapter": "verdict",
+      "paragraph": 1,
+      "card": "decode-delta",
+      "global_start_s": 342.9691,
+      "duration_s": 31.0591,
+      "global_end_s": 374.0282,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-verdict-p01.wav"
+    },
+    {
+      "chapter": "verdict",
+      "paragraph": 2,
+      "card": "draft-counts",
+      "global_start_s": 374.2782,
+      "duration_s": 35.166,
+      "global_end_s": 409.4442,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-verdict-p02.wav"
+    },
+    {
+      "chapter": "verdict",
+      "paragraph": 3,
+      "card": "verdict-conditional",
+      "global_start_s": 409.6942,
+      "duration_s": 36.9883,
+      "global_end_s": 446.6825,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-verdict-p03.wav"
+    },
+    {
+      "chapter": "traffic",
+      "paragraph": 1,
+      "card": "meter-daily",
+      "global_start_s": 447.0825,
+      "duration_s": 32.7863,
+      "global_end_s": 479.8688,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-traffic-p01.wav"
+    },
+    {
+      "chapter": "traffic",
+      "paragraph": 2,
+      "card": "server-log",
+      "global_start_s": 480.1188,
+      "duration_s": 32.572,
+      "global_end_s": 512.6908,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-traffic-p02.wav"
+    },
+    {
+      "chapter": "traffic",
+      "paragraph": 3,
+      "card": "engine-dspark",
+      "global_start_s": 512.9408,
+      "duration_s": 45.5075,
+      "global_end_s": 558.4483,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-traffic-p03.wav"
+    },
+    {
+      "chapter": "boundary",
+      "paragraph": 1,
+      "card": "boundary-fits-spills",
+      "global_start_s": 558.8483,
+      "duration_s": 48.9528,
+      "global_end_s": 607.8011,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-boundary-p01.wav"
+    },
+    {
+      "chapter": "boundary",
+      "paragraph": 2,
+      "card": "limits-map",
+      "global_start_s": 608.0511,
+      "duration_s": 33.778,
+      "global_end_s": 641.8291,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-boundary-p02.wav"
+    },
+    {
+      "chapter": "caveats",
+      "paragraph": 1,
+      "card": "caveats-method",
+      "global_start_s": 642.2291,
+      "duration_s": 30.2022,
+      "global_end_s": 672.4313,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-caveats-p01.wav"
+    },
+    {
+      "chapter": "caveats",
+      "paragraph": 2,
+      "card": "caveats-limits",
+      "global_start_s": 672.6813,
+      "duration_s": 29.8732,
+      "global_end_s": 702.5545,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-caveats-p02.wav"
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 1,
+      "card": "gap-pricing",
+      "global_start_s": 702.9545,
+      "duration_s": 33.4279,
+      "global_end_s": 736.3824,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-gap-p01.wav"
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 2,
+      "card": "gap-receipt",
+      "global_start_s": 736.6324,
+      "duration_s": 42.7525,
+      "global_end_s": 779.3849,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-gap-p02.wav"
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 3,
+      "card": "gap-endcard",
+      "global_start_s": 779.6349,
+      "duration_s": 41.1395,
+      "global_end_s": 820.7744,
+      "chunk": "repo\\03-audio\\final-ep11\\chunks\\chunk-gap-p03.wav"
+    }
+  ],
+  "master_narration_wav": "repo\\03-audio\\final-ep11\\master-narration-ep11.wav",
+  "master_duration_s": 821.774,
+  "card_mapping": {
+    "coldopen": [
+      "title-open",
+      "claim-map"
+    ],
+    "controversy": [
+      "x-spill-case",
+      "claims-vs-boundary"
+    ],
+    "method": [
+      "rig-sheet",
+      "method-ab"
+    ],
+    "ab": [
+      "ab-table-core",
+      "ab-table-context",
+      "ab-acceptance-vram"
+    ],
+    "verdict": [
+      "decode-delta",
+      "draft-counts",
+      "verdict-conditional"
+    ],
+    "traffic": [
+      "meter-daily",
+      "server-log",
+      "engine-dspark"
+    ],
+    "boundary": [
+      "boundary-fits-spills",
+      "limits-map"
+    ],
+    "caveats": [
+      "caveats-method",
+      "caveats-limits"
+    ],
+    "gap": [
+      "gap-pricing",
+      "gap-receipt",
+      "gap-endcard"
+    ]
+  },
+  "render": {
+    "generated_local": "2026-12-28",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "total_frames": 24653,
+    "segments": [
+      {
+        "chapter": "coldopen",
+        "paragraph": 1,
+        "card": "title-open",
+        "t0": 0.0,
+        "t1": 31.1395,
+        "dur_s": 31.1395,
+        "index": 0,
+        "frames": 934,
+        "file": "repo\\05-exports\\video-11-work\\segs\\01-title-open.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 31.1333
+      },
+      {
+        "chapter": "coldopen",
+        "paragraph": 2,
+        "card": "claim-map",
+        "t0": 31.1395,
+        "t1": 65.6482,
+        "dur_s": 34.5087,
+        "index": 1,
+        "frames": 1035,
+        "file": "repo\\05-exports\\video-11-work\\segs\\02-claim-map.mp4",
+        "motion": "pan_lr",
+        "seg_dur_s": 34.5
+      },
+      {
+        "chapter": "controversy",
+        "paragraph": 1,
+        "card": "x-spill-case",
+        "t0": 65.6482,
+        "t1": 111.6662,
+        "dur_s": 46.018,
+        "index": 2,
+        "frames": 1381,
+        "file": "repo\\05-exports\\video-11-work\\segs\\03-x-spill-case.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 46.0333
+      },
+      {
+        "chapter": "controversy",
+        "paragraph": 2,
+        "card": "claims-vs-boundary",
+        "t0": 111.6662,
+        "t1": 158.3816,
+        "dur_s": 46.7154,
+        "index": 3,
+        "frames": 1401,
+        "file": "repo\\05-exports\\video-11-work\\segs\\04-claims-vs-boundary.mp4",
+        "motion": "pan_rl",
+        "seg_dur_s": 46.7
+      },
+      {
+        "chapter": "method",
+        "paragraph": 1,
+        "card": "rig-sheet",
+        "t0": 158.3816,
+        "t1": 190.6209,
+        "dur_s": 32.2393,
+        "index": 4,
+        "frames": 968,
+        "file": "repo\\05-exports\\video-11-work\\segs\\05-rig-sheet.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 32.2667
+      },
+      {
+        "chapter": "method",
+        "paragraph": 2,
+        "card": "method-ab",
+        "t0": 190.6209,
+        "t1": 234.6563,
+        "dur_s": 44.0354,
+        "index": 5,
+        "frames": 1321,
+        "file": "repo\\05-exports\\video-11-work\\segs\\06-method-ab.mp4",
+        "motion": "pan_lr",
+        "seg_dur_s": 44.0333
+      },
+      {
+        "chapter": "ab",
+        "paragraph": 1,
+        "card": "ab-table-core",
+        "t0": 234.6563,
+        "t1": 264.9588,
+        "dur_s": 30.3025,
+        "index": 6,
+        "frames": 909,
+        "file": "repo\\05-exports\\video-11-work\\segs\\07-ab-table-core.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 30.3
+      },
+      {
+        "chapter": "ab",
+        "paragraph": 2,
+        "card": "ab-table-context",
+        "t0": 264.9588,
+        "t1": 300.2796,
+        "dur_s": 35.3208,
+        "index": 7,
+        "frames": 1059,
+        "file": "repo\\05-exports\\video-11-work\\segs\\08-ab-table-context.mp4",
+        "motion": "pan_rl",
+        "seg_dur_s": 35.3
+      },
+      {
+        "chapter": "ab",
+        "paragraph": 3,
+        "card": "ab-acceptance-vram",
+        "t0": 300.2796,
+        "t1": 342.9691,
+        "dur_s": 42.6895,
+        "index": 8,
+        "frames": 1281,
+        "file": "repo\\05-exports\\video-11-work\\segs\\09-ab-acceptance-vram.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 42.7
+      },
+      {
+        "chapter": "verdict",
+        "paragraph": 1,
+        "card": "decode-delta",
+        "t0": 342.9691,
+        "t1": 374.2782,
+        "dur_s": 31.3091,
+        "index": 9,
+        "frames": 939,
+        "file": "repo\\05-exports\\video-11-work\\segs\\10-decode-delta.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 31.3
+      },
+      {
+        "chapter": "verdict",
+        "paragraph": 2,
+        "card": "draft-counts",
+        "t0": 374.2782,
+        "t1": 409.6942,
+        "dur_s": 35.416,
+        "index": 10,
+        "frames": 1063,
+        "file": "repo\\05-exports\\video-11-work\\segs\\11-draft-counts.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 35.4333
+      },
+      {
+        "chapter": "verdict",
+        "paragraph": 3,
+        "card": "verdict-conditional",
+        "t0": 409.6942,
+        "t1": 447.0825,
+        "dur_s": 37.3883,
+        "index": 11,
+        "frames": 1121,
+        "file": "repo\\05-exports\\video-11-work\\segs\\12-verdict-conditional.mp4",
+        "motion": "pan_lr",
+        "seg_dur_s": 37.3667
+      },
+      {
+        "chapter": "traffic",
+        "paragraph": 1,
+        "card": "meter-daily",
+        "t0": 447.0825,
+        "t1": 480.1188,
+        "dur_s": 33.0363,
+        "index": 12,
+        "frames": 992,
+        "file": "repo\\05-exports\\video-11-work\\segs\\13-meter-daily.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 33.0667
+      },
+      {
+        "chapter": "traffic",
+        "paragraph": 2,
+        "card": "server-log",
+        "t0": 480.1188,
+        "t1": 512.9408,
+        "dur_s": 32.822,
+        "index": 13,
+        "frames": 984,
+        "file": "repo\\05-exports\\video-11-work\\segs\\14-server-log.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 32.8
+      },
+      {
+        "chapter": "traffic",
+        "paragraph": 3,
+        "card": "engine-dspark",
+        "t0": 512.9408,
+        "t1": 558.8483,
+        "dur_s": 45.9075,
+        "index": 14,
+        "frames": 1377,
+        "file": "repo\\05-exports\\video-11-work\\segs\\15-engine-dspark.mp4",
+        "motion": "pan_rl",
+        "seg_dur_s": 45.9
+      },
+      {
+        "chapter": "boundary",
+        "paragraph": 1,
+        "card": "boundary-fits-spills",
+        "t0": 558.8483,
+        "t1": 608.0511,
+        "dur_s": 49.2028,
+        "index": 15,
+        "frames": 1477,
+        "file": "repo\\05-exports\\video-11-work\\segs\\16-boundary-fits-spills.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 49.2333
+      },
+      {
+        "chapter": "boundary",
+        "paragraph": 2,
+        "card": "limits-map",
+        "t0": 608.0511,
+        "t1": 642.2291,
+        "dur_s": 34.178,
+        "index": 16,
+        "frames": 1025,
+        "file": "repo\\05-exports\\video-11-work\\segs\\17-limits-map.mp4",
+        "motion": "pan_lr",
+        "seg_dur_s": 34.1667
+      },
+      {
+        "chapter": "caveats",
+        "paragraph": 1,
+        "card": "caveats-method",
+        "t0": 642.2291,
+        "t1": 672.6813,
+        "dur_s": 30.4522,
+        "index": 17,
+        "frames": 913,
+        "file": "repo\\05-exports\\video-11-work\\segs\\18-caveats-method.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 30.4333
+      },
+      {
+        "chapter": "caveats",
+        "paragraph": 2,
+        "card": "caveats-limits",
+        "t0": 672.6813,
+        "t1": 702.9545,
+        "dur_s": 30.2732,
+        "index": 18,
+        "frames": 909,
+        "file": "repo\\05-exports\\video-11-work\\segs\\19-caveats-limits.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 30.3
+      },
+      {
+        "chapter": "gap",
+        "paragraph": 1,
+        "card": "gap-pricing",
+        "t0": 702.9545,
+        "t1": 736.6324,
+        "dur_s": 33.6779,
+        "index": 19,
+        "frames": 1010,
+        "file": "repo\\05-exports\\video-11-work\\segs\\20-gap-pricing.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 33.6667
+      },
+      {
+        "chapter": "gap",
+        "paragraph": 2,
+        "card": "gap-receipt",
+        "t0": 736.6324,
+        "t1": 779.6349,
+        "dur_s": 43.0025,
+        "index": 20,
+        "frames": 1290,
+        "file": "repo\\05-exports\\video-11-work\\segs\\21-gap-receipt.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 43.0
+      },
+      {
+        "chapter": "gap",
+        "paragraph": 3,
+        "card": "gap-endcard",
+        "t0": 779.6349,
+        "t1": 821.7744,
+        "dur_s": 42.1395,
+        "index": 21,
+        "frames": 1264,
+        "file": "repo\\05-exports\\video-11-work\\segs\\22-gap-endcard.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 42.1333
+      }
+    ],
+    "video_full_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1",
+          "duration": "821.766667",
+          "nb_frames": "24653"
+        }
+      ],
+      "format": {
+        "duration": "821.766667",
+        "size": "42346780",
+        "bit_rate": "412251"
+      }
+    },
+    "final_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1",
+          "duration": "821.766667",
+          "nb_frames": "24653"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "duration": "821.774417",
+          "nb_frames": "38522"
+        }
+      ],
+      "format": {
+        "duration": "821.774417",
+        "size": "62588701",
+        "bit_rate": "609302"
+      }
+    },
+    "final_path": "repo\\05-exports\\video-11-draft-v1.mp4",
+    "audio": "master narration WAV -> AAC 48 kHz stereo 192k"
+  }
+}

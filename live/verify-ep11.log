@@ -1,0 +1,104 @@
+== 1) ruff check ==
+All checks passed!
+ruff_exit=0
+== 2) shell syntax ==
+bash_n_exit=0
+== 3) python compile ==
+py_compile_exit=0
+== 4) tests ==
+test_22_cards_exist_1920x1080 (test_ep11.Ep11Tests.test_22_cards_exist_1920x1080) ... ok
+test_captured_ab_summary_has_no_video10_numbers (test_ep11.Ep11Tests.test_captured_ab_summary_has_no_video10_numbers) ... ok
+test_card_audit_zero_overflow_overlap (test_ep11.Ep11Tests.test_card_audit_zero_overflow_overlap) ... ok
+test_card_meta_matches_audit (test_ep11.Ep11Tests.test_card_meta_matches_audit) ... ok
+test_chapter_wpm_all_in_135_155 (test_ep11.Ep11Tests.test_chapter_wpm_all_in_135_155) ... ok
+test_depth_64k_256k (test_ep11.Ep11Tests.test_depth_64k_256k) ... ok
+test_depth_acceptance_logs (test_ep11.Ep11Tests.test_depth_acceptance_logs) ... ok
+test_final_render_ffprobe (test_ep11.Ep11Tests.test_final_render_ffprobe) ... ok
+test_fresh_d3_meter_and_log (test_ep11.Ep11Tests.test_fresh_d3_meter_and_log) ... ok
+test_fresh_engine_production_summaries (test_ep11.Ep11Tests.test_fresh_engine_production_summaries) ... ok
+test_gap_receipt_and_pricing (test_ep11.Ep11Tests.test_gap_receipt_and_pricing) ... ok
+test_master_narration_wav_duration (test_ep11.Ep11Tests.test_master_narration_wav_duration) ... ok
+test_official_bench_decode_and_prefill (test_ep11.Ep11Tests.test_official_bench_decode_and_prefill) ... ok
+test_official_draft_counts_and_lookup_nuance (test_ep11.Ep11Tests.test_official_draft_counts_and_lookup_nuance) ... ok
+test_owner_windows_final_verify_pass (test_ep11.Ep11Tests.test_owner_windows_final_verify_pass) ... ok
+test_package_qc_all_checks_true (test_ep11.Ep11Tests.test_package_qc_all_checks_true) ... ok
+test_qwen_cards_v1_and_manifest_present (test_ep11.Ep11Tests.test_qwen_cards_v1_and_manifest_present) ... ok
+test_qwen_cards_v2_22_pass (test_ep11.Ep11Tests.test_qwen_cards_v2_22_pass) ... ok
+test_qwen_frame_sheets_4_pass (test_ep11.Ep11Tests.test_qwen_frame_sheets_4_pass) ... ok
+test_qwen_thumbnails_6_of_6_pass (test_ep11.Ep11Tests.test_qwen_thumbnails_6_of_6_pass) ... ok
+test_readme_and_qc_docs_quote_verdicts (test_ep11.Ep11Tests.test_readme_and_qc_docs_quote_verdicts) ... ok
+test_required_files_exist (test_ep11.Ep11Tests.test_required_files_exist) ... ok
+test_script_chapter_stamps_match_timeline (test_ep11.Ep11Tests.test_script_chapter_stamps_match_timeline) ... ok
+test_script_has_measure_and_upload_gate (test_ep11.Ep11Tests.test_script_has_measure_and_upload_gate) ... ok
+test_script_narration_word_count_and_counts (test_ep11.Ep11Tests.test_script_narration_word_count_and_counts) ... ok
+test_script_no_placeholders_or_tbd (test_ep11.Ep11Tests.test_script_no_placeholders_or_tbd) ... ok
+test_short_probe_deltas_acceptance (test_ep11.Ep11Tests.test_short_probe_deltas_acceptance) ... ok
+test_thumbnails_three_concepts_and_staged_A (test_ep11.Ep11Tests.test_thumbnails_three_concepts_and_staged_A) ... ok
+test_timeline_22_cards_one_per_paragraph (test_ep11.Ep11Tests.test_timeline_22_cards_one_per_paragraph) ... ok
+test_timeline_placements_no_overlap_and_match_manifest (test_ep11.Ep11Tests.test_timeline_placements_no_overlap_and_match_manifest) ... ok
+test_timeline_total_contiguous_and_gaps (test_ep11.Ep11Tests.test_timeline_total_contiguous_and_gaps) ... ok
+test_title_locked_and_not_baked (test_ep11.Ep11Tests.test_title_locked_and_not_baked) ... ok
+test_vo_chunks_manifest_chapters_cover_timeline (test_ep11.Ep11Tests.test_vo_chunks_manifest_chapters_cover_timeline) ... ok
+test_vo_manifest_22_chunks_and_speeds (test_ep11.Ep11Tests.test_vo_manifest_22_chunks_and_speeds) ... ok
+test_whisper_chapter_starts_json (test_ep11.Ep11Tests.test_whisper_chapter_starts_json) ... ok
+test_whisper_diff_final_missing_zero (test_ep11.Ep11Tests.test_whisper_diff_final_missing_zero) ... ok
+test_whisper_transcript_and_srt (test_ep11.Ep11Tests.test_whisper_transcript_and_srt) ... ok
+test_yt_stage_captions_dossier_logs (test_ep11.Ep11Tests.test_yt_stage_captions_dossier_logs) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.181s
+
+OK
+unittest_exit=0
+== 5) Whisper round-trip (final render transcript + chapters) ==
+transcript: render-transcript-ep11.json; segments=273; seconds=821.7744375; span 0.00s .. 820.74s
+expected tokens: 148; missing: 0
+missing: (none)
+
+cosmetic ASR homophones/phonetic spellings observed (documented; audio verified separately):
+  DeepSeq/deep seek (ASR homophone for DeepSeek; audio verified in samples/chapters)
+  Quinn/QUEN (ASR phonetic spelling for Qwen; audio says Kwen, samples verified)
+  servicing/servicy AI (ASR phonetic approximation of servasyy_ai handle; card shows exact handle)
+  pros (ASR homophone for prose)
+  fit's/Fitz (ASR contraction/phonetic slip from fits V R A M; audio spells letters)
+  VRM (ASR dropped letter in spelled-out V R A M for VRAM)
+  field's (ASR apostrophe typo for fields)
+  system D (ASR rendering of spoken system D for systemd)
+  Lepilai/Lapili (ASR phonetic spelling for Lapilli)
+transcript: chapter-whisper-ep11/*.json; segments=267; seconds=817.574
+expected tokens: 148; missing: 0
+missing: (none)
+
+cosmetic ASR homophones/phonetic spellings observed (documented; audio verified separately):
+  DeepSeq/deep seek (ASR homophone for DeepSeek; audio verified in samples/chapters)
+  DSPARC (ASR misspelling/typo for DSpark; DSpark sample audio verified)
+  Quinn/QUEN (ASR phonetic spelling for Qwen; audio says Kwen, samples verified)
+  servicing/servicy AI (ASR phonetic approximation of servasyy_ai handle; card shows exact handle)
+  case hits (ASR typo for cache hits; caysh respell verified in cache sample)
+  pros (ASR homophone for prose)
+  marketing peek (ASR homophone for peak)
+  DOT69 (ASR rendering of spoken dot sixty-nine for .69 host)
+  fit's/Fitz (ASR contraction/phonetic slip from fits V R A M; audio spells letters)
+  VRM (ASR dropped letter in spelled-out V R A M for VRAM)
+  field's (ASR apostrophe typo for fields)
+  Lepilai/Lapili (ASR phonetic spelling for Lapilli)
+whisper_exit=0
+== 6) SRT rebuild + audit ==
+{
+  "source": "render-transcript-ep11.json",
+  "whisper_segments": 273,
+  "cues": 273,
+  "video_duration_s": 821.774,
+  "transcript_duration_s": 821.774,
+  "srt_end_s": 821.774,
+  "coverage_s": 821.774,
+  "coverage_pct": 100.0,
+  "gaps": 0,
+  "overlaps": 0,
+  "max_lines_per_cue": 2,
+  "srt_path": "E:\\youtube\\05-exports\\video-11-draft-v1.srt"
+}
+srt_exit=0
+== 7) packaging/audio QC ==
+packaging_qc_exit=0
+VERIFY_OK

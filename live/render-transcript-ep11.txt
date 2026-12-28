@@ -1,0 +1,273 @@
+[00:00] Speculative decoding is sold as the easy speed up
+[00:02] for old Tesla V100s.
+[00:05] A small drafter guesses several tokens ahead.
+[00:08] The big model checks them in one pass,
+[00:10] and accepted guesses turn one decode step into several.
+[00:14] The catch is that word accepted.
+[00:16] Missed guesses or draft memory pushing experts out of VRAM
+[00:20] can turn the speed up into a slow down.
+[00:22] Today, I test DeepSeek's DSpark on one pack,
+[00:25] one rig, same settings, on and off.
+[00:28] Not a marketing peak, both ways.
+[00:31] My locked question, does speculative decoding
+[00:33] really speed up Tesla V100, or can it make one slower?
+[00:38] My lab is eight V100s with 176 gigabytes of VRAM,
+[00:43] 56 CPU threads, and 503 gigabytes of RAM on the .69 host.
+[00:49] All eight cards serve one engine,
+[00:51] Project Maya 1.2.43, running DeepSeek Flash 1214
+[00:56] at about a million tokens of context with three slots.
+[00:59] The rig card lists the full GPU mix.
+[01:02] Here, the pack fits and I flip one switch.
+[01:05] The counter evidence is a controlled A versus B servicy.
+[01:09] A I published on X on November 2nd.
+[01:12] On two 32 gigabyte V100s,
+[01:14] a two bit DeepSeek pack overflowed VRAM,
+[01:17] forcing DSpark on cut decode
+[01:19] from about 21 to 17 tokens per second,
+[01:23] roughly 18% slower, and pre-fill fell 12%.
+[01:27] About 7.5 gigabytes went to the draft tower.
+[01:30] The stated cause, verification moved over three times
+[01:34] the expert bytes over PCI Express and host RAM.
+[01:38] A pull request gained on a newer card,
+[01:40] but measured zero gain on Volta.
+[01:43] That is a negative result at the spilled VRAM boundary.
+[01:46] I did not run that probe, the owner declined it,
+[01:49] and I do not claim reproduction.
+[01:51] Engine marketing tells a brighter story.
+[01:54] Chinook claims 381 tokens per second on Quinn,
+[01:57] four over five times stock llama.cpp,
+[02:01] and 145 on Quinn 3, eight with D Flash 2.
+[02:06] Lepilai lists 147 on Quinn,
+[02:08] four with a drafter on one V100.
+[02:11] Those are different engines, quants, and workloads
+[02:14] from my Maya DeepSeek test.
+[02:16] I call them context, not fake.
+[02:18] My rig is on the fitting side.
+[02:20] The pack fits in 176 gigabytes,
+[02:23] and production snapshots show expert cache hits
+[02:26] around 100%.
+[02:28] So I test the fit's VRAM side,
+[02:31] and explain the spill side from X's sourced result.
+[02:34] That boundary decides whether the same drafter helps or hurts.
+[02:38] Setup gets one short beat, not an install tutorial.
+[02:42] The engine card shows project Maya version 1.2.43,
+[02:46] serving DeepSeek Flash 12.14
+[02:49] at a million tokens of context,
+[02:51] with three slots and MCP tools on.
+[02:54] The live config spans all eight GPUs
+[02:56] and runs three conversations.
+[02:58] D Spark is enabled at its default confidence.
+[03:01] The system D unit passes the MCP config,
+[03:05] so tools come back.
+[03:06] That is enough to reproduce this test.
+[03:08] Installation stays out.
+[03:10] The controlled A versus B copies
+[03:12] that config and changes one value.
+[03:14] D Spark on becomes off.
+[03:16] Same pack, GPU map, environment, slots,
+[03:20] context, and parallel setting.
+[03:22] The owner runs the window.
+[03:23] I cannot restart the engine,
+[03:25] so the agent goes dark while Maya is down.
+[03:28] Each arm runs Maya's official benchmark
+[03:30] on structured topics and small cold prefills,
+[03:33] then probes ordinary prose, code,
+[03:36] and long context at 64K and 256K, cold and repeated.
+[03:41] Three answers per class, greedy thinking off.
+[03:44] One nuance, D Spark off disables D Spark,
+[03:47] but prompt lookup stays in both arms,
+[03:50] so this isolates D Spark, not every speculative mechanism.
+[03:54] Here is the raw fits VRM table.
+[03:57] Official structured topics nearly doubled.
+[04:00] 78 tokens per second ON against 39 off.
+[04:04] Code probes gained almost as much,
+[04:06] and ordinary prose less, about 47 against 39,
+[04:10] because acceptance is lower there.
+[04:12] Cold pre-fill barely moved at either size.
+[04:15] Exact medians, ranges, and every row sit on the card.
+[04:19] Pre-fill measures prompt reading speed, not decode,
+[04:22] and the bench keeps cached prefixes out.
+[04:25] Longer context could make verification expensive,
+[04:28] but here it did not.
+[04:29] At 64,000 tokens, decode was about 60 ON against 42 off.
+[04:34] At 256,000, about 61 against 44.
+[04:39] Cold pre-fill barely moved at either depth.
+[04:42] Repeating a prompt cached all but one token
+[04:44] with a read around 36 milliseconds.
+[04:47] Repeat decode held near 60 ON against 45 off.
+[04:51] Every arm was greedy, thinking off.
+[04:53] 256 new tokens, checksums matched, quiet check passed.
+[04:57] Exact token counts are on the card.
+[05:00] Acceptance explains whether the drafter paid for itself.
+[05:03] On official topics, D Spark kept about 78% of its drafts.
+[05:08] Off offered zero D Spark drafts,
+[05:11] and prompt lookup kept only 17 of 50, 34%.
+[05:15] Both loads took about four minutes.
+[05:17] Probe servers cold started a bit slower.
+[05:19] VRAM was close.
+[05:21] ON used tens of MIB more, widening at long context
+[05:25] with exact figures on the cards.
+[05:27] Drafter weights about 2.5 gigabytes
+[05:30] sit on one GPU in both arms,
+[05:32] because D Spark off disables drafting, not loading.
+[05:36] D Spark none would unload them.
+[05:39] Medians cover three answers.
+[05:40] Full spreads and counts are on the cards.
+[05:43] The FITS VRAM verdict is yes.
+[05:46] D Spark sped this rig up rather than slowing it down.
+[05:49] Structured decode nearly doubled.
+[05:52] Long context decode held gains around 38 to 42%.
+[05:56] Ordinary pros improved about 20%.
+[05:59] Pre-fill stayed flat within two tokens per second
+[06:02] at every depth, with exact values on the cards.
+[06:05] VRAM case I measured no slowdown.
+[06:09] The 18% slowdown is X's spill boundary, not reproduced here.
+[06:14] The mechanism is simple.
+[06:16] Each round spends compute on the drafter.
+[06:18] Then one model pass checks several tokens.
+[06:21] Accepted drafts commit several tokens per step
+[06:24] and decode speeds up.
+[06:25] Missed drafts or rising overheads slow it down.
+[06:28] X's spill case pulls experts from host RAM.
+[06:31] So every extra drafted token multiplies PCI express traffic.
+[06:36] Here acceptance ranged from about 62% on ordinary pros
+[06:40] to over 80% on structured code and long context,
+[06:44] giving gains from about 20 to almost 100% with no slowdown.
+[06:49] The honest answer is conditional.
+[06:51] On my 176 gigabyte rig with the pack fitting
+[06:55] and expert cache hits near 100%,
+[06:58] D Spark is a real decode speed up.
+[07:01] It is biggest on structured and code like output
+[07:03] where acceptance sits around 78 to 82%
+[07:07] and smallest on ordinary pros where acceptance falls
+[07:11] to about 62% and the gain is about 20%.
+[07:15] It is not a free win.
+[07:16] Pre-fill does not move.
+[07:18] VRAM bookkeeping differs by tens of MIB.
+[07:21] Drafter weights still load with D Spark off
+[07:24] and prompt lookup stays in both arms.
+[07:27] Production traffic is fresh at capture time, not recycled.
+[07:31] The meter for DSV4-12-14 shows nearly 3000 requests,
+[07:36] about three quarters of a billion prompt tokens
+[07:39] and over 95% cached with more than 3 million output tokens
+[07:43] over about 11 days.
+[07:45] Most prompt tokens are repeated context reused
+[07:48] by the server and the meter is read only.
+[07:51] Nothing was reset.
+[07:52] That is real agent traffic on a shared rig,
+[07:55] not a quiet benchmark with exact daily totals
+[07:58] on the meter card.
+[08:00] The current server log has 362 completed generations.
+[08:04] Decode median is about 61 tokens per second
+[08:07] with a 31 to 81 spread and expert cache hits median 100%.
+[08:13] Latest restart took just over four minutes,
+[08:15] three conversations at once, no engine waits.
+[08:19] Recent summaries include a 445,000 token prompt
+[08:23] and hundreds above 100,000.
+[08:25] I show a real request line on the card.
+[08:28] This is production traffic
+[08:29] and the log includes my open code session.
+[08:32] Engine summary split draft sources cleanly.
+[08:36] Across segments 20 through 23,
+[08:38] about 340 summaries show about 97% prompt reuse
+[08:43] with most requests above 100,000 tokens.
+[08:46] D Spark kept about 74% of its drafts.
+[08:50] All drafts combined about 75%
+[08:53] and prompt lookup about 83%.
+[08:55] Exact counts sit on the engine card.
+[08:58] Segment decode medians run 61 to 69 tokens per second
+[09:02] beside the server median of 61.
+[09:05] Real traffic mixes both paths.
+[09:07] The A versus B test isolates D Spark.
+[09:10] I quote the field's drafts K of D kept,
+[09:13] D Spark K of D and lookup K of D
+[09:16] because averaging them blurs the mechanism.
+[09:18] The honest boundary is memory.
+[09:21] In my FITS VRAM case,
+[09:23] the pack and draft tower fit in 176 gigabytes.
+[09:27] Expert cache hits stay above 99%
+[09:30] and extra memory from D Spark shows in per GPU snapshots.
+[09:34] In X's spill case, experts move to host RAM
+[09:37] and verification multiplies PCI express traffic.
+[09:41] So the same drafter can cost about 18% decode.
+[09:45] I did not reproduce it and ran no spill probe.
+[09:48] These results sit on opposite sides of a capacity line.
+[09:51] Short probes left roughly 7.8 gigabytes free
+[09:54] ON versus 7.8 off.
+[09:57] Long context left about 6.7 versus 6.9
+[10:01] around 110 MIB less free with ON.
+[10:05] Exact figures are on the boundary card.
+[10:08] Limits come with that boundary.
+[10:09] The live server has three slots, not one.
+[10:12] Each extra slot takes context VRAM from expert cache.
+[10:16] Max context is a million tokens
+[10:19] and DS4 memory pinning uses 16 threads.
+[10:22] A Quinn 4FITQ config exists for two 32 gigabyte cards
+[10:27] with an MTP drafter,
+[10:29] but the owner approved only the DeepSeqD Spark window
+[10:33] and declined the QuinnPack switch.
+[10:35] So MTP on versus off is not tested and stays unverified.
+[10:39] Quinn claims remain external.
+[10:42] Method caveats.
+[10:43] The official benchmark covers structured topics
+[10:46] and cold pre-fill.
+[10:47] But ordinary pros, code and long context probes
+[10:50] ran over HTTP on a temporary config server,
+[10:54] not the standard IO bench.
+[10:56] Prompt lookup stays on in both arms.
+[10:59] So DSpark off does not turn off every speculative mechanism.
+[11:03] One load per arm and three short answers
+[11:05] per class mean medians
+[11:07] describe this hardware build in prompts,
+[11:10] not universal speed or quality.
+[11:12] Limits caveats.
+[11:14] The rig is shared and production logs
+[11:16] include my own open code traffic.
+[11:18] So real use medians are aggregates, not a quiet bench.
+[11:22] Paid APIs do not publish tokens per second.
+[11:25] Hosted throughput stays unverified
+[11:27] and I make no local versus hosted speed claim.
+[11:30] Power figures are GPU wall estimates
+[11:33] at 15 cents per kilowatt hour, not invoices.
+[11:36] This is only DSpark, other engines, Quants or Quinn,
+[11:40] four MTP may differ.
+[11:43] The gap starts with model distance.
+[11:45] Official DeepSeq pricing fetched fresh today
+[11:47] says DeepSeq flash is served by DeepSeq v4.1 flash 1214,
+[11:53] the same checkpoint I run locally.
+[11:55] So the model gap is zero.
+[11:57] What remains is service, price and throughput.
+[12:00] Off peak rates are three tenths
+[12:01] of a cent per million cached input,
+[12:04] 15 cents per million uncached input
+[12:06] and 60 cents per million output.
+[12:09] Peak doubles those rates with 2,500 concurrency.
+[12:13] Paid APIs do not publish tokens per second.
+[12:16] Priced against the fresh meter band,
+[12:18] the API bill is $9.06 off peak and 18.12 at peak.
+[12:24] Electricity for the same 263 hours,
+[12:28] $11.85 at 300 watts idle,
+[12:31] 13.92 at the live 352 watt snapshot
+[12:35] and 26.34 at the 667 watt bench basis.
+[12:40] GPUs only shared rig, not an invoice.
+[12:43] Local power is not cheaper than off peak API.
+[12:46] Against peak it depends on load,
+[12:48] idle below peak, bench above.
+[12:50] What the test changes is local speed per watt
+[12:53] and tokens per dollar, not quality.
+[12:55] DSpark changes how many tokens the same power buys.
+[12:59] Did the gap move?
+[13:00] The model gap stays zero.
+[13:02] The checkpoint did not change
+[13:04] and the cost story is the same
+[13:06] with a larger band and fresh snapshot.
+[13:08] What moved is our understanding of speed.
+[13:11] Speculative decoding is not a free toggle.
+[13:14] Here DSpark doubled structured decode
+[13:16] and added about 20% to ordinary pros with pre-fill unchanged
+[13:21] while the spill boundary can still reverse it.
+[13:23] Paid endpoints still do not disclose tokens per second.
+[13:27] My box has three slots against 2,500 API concurrency.
+[13:32] Open model distance stays zero.
+[13:34] That is the gap, same model, different economics
+[13:37] and a speed lever that depends on acceptance and memory.

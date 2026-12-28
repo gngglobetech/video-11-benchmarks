@@ -1,0 +1,17 @@
+transcript: chapter-whisper-ep11/*.json; segments=267; seconds=817.574
+expected tokens: 148; missing: 0
+missing: (none)
+
+cosmetic ASR homophones/phonetic spellings observed (documented; audio verified separately):
+  DeepSeq/deep seek (ASR homophone for DeepSeek; audio verified in samples/chapters)
+  DSPARC (ASR misspelling/typo for DSpark; DSpark sample audio verified)
+  Quinn/QUEN (ASR phonetic spelling for Qwen; audio says Kwen, samples verified)
+  servicing/servicy AI (ASR phonetic approximation of servasyy_ai handle; card shows exact handle)
+  case hits (ASR typo for cache hits; caysh respell verified in cache sample)
+  pros (ASR homophone for prose)
+  marketing peek (ASR homophone for peak)
+  DOT69 (ASR rendering of spoken dot sixty-nine for .69 host)
+  fit's/Fitz (ASR contraction/phonetic slip from fits V R A M; audio spells letters)
+  VRM (ASR dropped letter in spelled-out V R A M for VRAM)
+  field's (ASR apostrophe typo for fields)
+  Lepilai/Lapili (ASR phonetic spelling for Lapilli)

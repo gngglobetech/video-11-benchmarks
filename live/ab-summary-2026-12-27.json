@@ -1,0 +1,1670 @@
+{
+  "episode": "VIDEO 11",
+  "stamp": "2026-12-27",
+  "label": "controlled DeepSeek-V4.1-Flash-1214 DSpark ON vs OFF owner-run A/B (fits-VRAM case) + fixed API probes + fresh read-only production capture",
+  "owner_windows": {
+    "window1_dir": "live\\owner-bench\\bench-ep11-20261228-013350",
+    "window1_raw_status": [
+      "LIVE_DSPARK_ON official_bench_rc=0 wall_s=327",
+      "LIVE_DSPARK_ON probe_rc=0 probe_cold_s=268 probe_json=/home/owner/bench-ep11-20261228-013350/probes-LIVE_DSPARK_ON.json",
+      "DSPARK_OFF official_bench_rc=0 wall_s=369",
+      "DSPARK_OFF probe_rc=0 probe_cold_s=267 probe_json=/home/owner/bench-ep11-20261228-013350/probes-DSPARK_OFF.json"
+    ],
+    "window1_note": "official bench + ordinary/code probes rc=0; 64K/256K probes failed on short article corpus; restore-check path bug fixed; guard restored live service healthy and config md5 unchanged",
+    "depth_on_dir": "live\\owner-bench\\bench-ep11-depth-20261228-021949",
+    "depth_on_note": "LIVE ON 64K/256K probes rc=0; OFF server launch failed because port 8090 was still bound after temp server stop; guard restored live service healthy",
+    "depth_off_dir": "live\\owner-bench\\bench-ep11-depth-20261228-025028",
+    "depth_off_raw_status": [
+      "DSPARK_OFF depth_probe_rc=0 probe_cold_s=267 probe_json=/home/owner/bench-ep11-depth-20261228-025028/probes-depth-DSPARK_OFF.json"
+    ],
+    "depth_off_verify": {
+      "checks": {
+        "health_status_ok": true,
+        "version_1_2_43": true,
+        "model_dsv4_1214": true,
+        "ctx_1048576": true,
+        "mcp_tools_true": true,
+        "slots_3": true,
+        "models_loaded_dsv4_1214": true,
+        "config_md5_unchanged": true,
+        "calibration_restore_report_before_restart": true,
+        "service_active": true,
+        "no_temp_probe_process": true
+      },
+      "restore_report": {
+        "restored": [
+          {
+            "original": "/home/owner/Maya-data/models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-S/maya-ds4/expert-profile.bin",
+            "was": "c5ee07dcfc5153cee2b8fb0060c6b13d",
+            "expected": "ad51d5685acd338ad2f402acbc92a082",
+            "after": "ad51d5685acd338ad2f402acbc92a082"
+          }
+        ],
+        "config_md5": "03b4988f63d73c08ee92272df81ce5f5"
+      },
+      "config_md5": "03b4988f63d73c08ee92272df81ce5f5"
+    },
+    "probe_script_fixes": [
+      "article repeats 1100/4400",
+      "--depth-only",
+      "restore backup_rel path",
+      "wait temp server process + TCP port release before next launch"
+    ]
+  },
+  "official_bench": {
+    "on": {
+      "file": "repo\\06-benchmarks\\video-11-speculative-decoding\\live\\owner-bench\\bench-ep11-20261228-013350\\official-LIVE_DSPARK_ON-engine.log",
+      "raw_excerpt": [
+        "Project Maya v1.2.43 benchmark, 2026-12-27 20:39",
+        "GPUs: 3x Tesla V100-PCIE-32GB, 5x Tesla V100-PCIE-16GB; RAM 504 GB; CPU Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz",
+        "setup: bench-config-LIVE_DSPARK_ON.json, context 1048576, GPUs [0, 1, 2, 3, 4, 5, 6, 7], drafting: DSpark on, 78% of drafts accepted",
+        "decode (writing the answer): median 78.0 (60.1-84.8) tokens/s over 3 answers of 256 tokens (greedy, thinking off)",
+        "prompt reading: 2K tokens, median 669 (665-684) tokens/s",
+        "prompt reading: 8K tokens, median 1299 (1294-1302) tokens/s",
+        "layout: GPUs: dev0,dev1,dev2,dev3,dev4,dev5,dev6,dev7 | engine: engine_kind=ds4 | drafting: DSpark on (engine log kept: /home/owner/project-maya/.bench-logs/this-r1.log)",
+        "wall time: quiet check 1 s, load 265 s, warm-up 6 s, decode 11 s, prompts 28 s, stop 14 s (total 324 s); all 327 s",
+        "G250-G51 | 3x Tesla V100-PCIE-32GB, 5x Tesla V100-PCIE-16GB | 535.309.01 | dsv4-1214 DeepSeek-V4.1-Flash-1214 | 1024K DSpark on, 78% of drafts accepted | a47693db+changes | v1.2.43 | decode 78.0 (60.1-84.8) | prompt 2K 669 / 8K 1299 | 2026-12-27",
+        "",
+        "engine lines:",
+        "ds4: CUDA4: 751 MiB of VRAM free with everything loaded (the reserve 600 MiB)"
+      ],
+      "decode": {
+        "median": 78.0,
+        "min": 60.1,
+        "max": 84.8,
+        "n": 3,
+        "tokens": 256
+      },
+      "pp2k": {
+        "median": 669.0,
+        "min": 665.0,
+        "max": 684.0,
+        "n": 3,
+        "tokens": 2048
+      },
+      "pp8k": {
+        "median": 1299.0,
+        "min": 1294.0,
+        "max": 1302.0,
+        "n": 3,
+        "tokens": 8192
+      },
+      "drafting_line": "DSpark on, 78% of drafts accepted",
+      "wall": {
+        "quiet_check_s": 1,
+        "load_s": 265,
+        "warmup_s": 6,
+        "decode_s": 11,
+        "prompts_s": 28,
+        "stop_s": 14,
+        "total_s": 324,
+        "all_s": 327
+      },
+      "request_rows": 10,
+      "decode_rows": 3,
+      "decode_draft_all_kept": 543,
+      "decode_draft_all_drawn": 693,
+      "decode_draft_all_pct": 78.35,
+      "decode_dspark_kept": 543,
+      "decode_dspark_drawn": 693,
+      "decode_dspark_pct": 78.35,
+      "decode_lookup_kept": 0,
+      "decode_lookup_drawn": 0,
+      "decode_lookup_pct": null,
+      "decode_rows_detail": [
+        {
+          "req": 0,
+          "prompt": 28,
+          "generated": 256,
+          "tg": 77.99,
+          "kept": 191,
+          "drawn": 238,
+          "dspark_kept": 191,
+          "dspark_drawn": 238,
+          "lookup_kept": 0,
+          "lookup_drawn": 0
+        },
+        {
+          "req": 0,
+          "prompt": 19,
+          "generated": 256,
+          "tg": 60.11,
+          "kept": 153,
+          "drawn": 214,
+          "dspark_kept": 153,
+          "dspark_drawn": 214,
+          "lookup_kept": 0,
+          "lookup_drawn": 0
+        },
+        {
+          "req": 0,
+          "prompt": 21,
+          "generated": 256,
+          "tg": 84.75,
+          "kept": 199,
+          "drawn": 241,
+          "dspark_kept": 199,
+          "dspark_drawn": 241,
+          "lookup_kept": 0,
+          "lookup_drawn": 0
+        }
+      ],
+      "prompt_read_rows": 6,
+      "warmup_rows": 1
+    },
+    "off": {
+      "file": "repo\\06-benchmarks\\video-11-speculative-decoding\\live\\owner-bench\\bench-ep11-20261228-013350\\official-DSPARK_OFF-engine.log",
+      "raw_excerpt": [
+        "Project Maya v1.2.43 benchmark, 2026-12-27 20:50",
+        "GPUs: 3x Tesla V100-PCIE-32GB, 5x Tesla V100-PCIE-16GB; RAM 504 GB; CPU Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz",
+        "setup: bench-config-DSPARK_OFF.json, context 1048576, GPUs [0, 1, 2, 3, 4, 5, 6, 7], drafting: DSpark off, 34% of drafts accepted",
+        "decode (writing the answer): median 39.1 (38.9-40.6) tokens/s over 3 answers of 256 tokens (greedy, thinking off)",
+        "prompt reading: 2K tokens, median 669 (668-685) tokens/s",
+        "prompt reading: 8K tokens, median 1298 (1296-1308) tokens/s",
+        "layout: GPUs: dev0,dev1,dev2,dev3,dev4,dev5,dev6,dev7 | engine: engine_kind=ds4 | drafting: DSpark off (engine log kept: /home/owner/project-maya/.bench-logs/this-r1.log)",
+        "wall time: quiet check 33 s, load 265 s, warm-up 6 s, decode 20 s, prompts 28 s, stop 13 s (total 332 s); all 367 s",
+        "G250-G51 | 3x Tesla V100-PCIE-32GB, 5x Tesla V100-PCIE-16GB | 535.309.01 | dsv4-1214 DeepSeek-V4.1-Flash-1214 | 1024K DSpark off, 34% of drafts accepted | a47693db+changes | v1.2.43 | decode 39.1 (38.9-40.6) | prompt 2K 669 / 8K 1298 | 2026-12-27",
+        "",
+        "engine lines:",
+        "ds4: CUDA4: 751 MiB of VRAM free with everything loaded (the reserve 600 MiB)"
+      ],
+      "decode": {
+        "median": 39.1,
+        "min": 38.9,
+        "max": 40.6,
+        "n": 3,
+        "tokens": 256
+      },
+      "pp2k": {
+        "median": 669.0,
+        "min": 668.0,
+        "max": 685.0,
+        "n": 3,
+        "tokens": 2048
+      },
+      "pp8k": {
+        "median": 1298.0,
+        "min": 1296.0,
+        "max": 1308.0,
+        "n": 3,
+        "tokens": 8192
+      },
+      "drafting_line": "DSpark off, 34% of drafts accepted",
+      "wall": {
+        "quiet_check_s": 33,
+        "load_s": 265,
+        "warmup_s": 6,
+        "decode_s": 20,
+        "prompts_s": 28,
+        "stop_s": 13,
+        "total_s": 332,
+        "all_s": 367
+      },
+      "request_rows": 10,
+      "decode_rows": 3,
+      "decode_draft_all_kept": 17,
+      "decode_draft_all_drawn": 50,
+      "decode_draft_all_pct": 34.0,
+      "decode_dspark_kept": 0,
+      "decode_dspark_drawn": 0,
+      "decode_dspark_pct": null,
+      "decode_lookup_kept": 17,
+      "decode_lookup_drawn": 50,
+      "decode_lookup_pct": 34.0,
+      "decode_rows_detail": [
+        {
+          "req": 0,
+          "prompt": 28,
+          "generated": 256,
+          "tg": 38.86,
+          "kept": 4,
+          "drawn": 20,
+          "dspark_kept": 0,
+          "dspark_drawn": 0,
+          "lookup_kept": 4,
+          "lookup_drawn": 20
+        },
+        {
+          "req": 0,
+          "prompt": 19,
+          "generated": 256,
+          "tg": 39.11,
+          "kept": 1,
+          "drawn": 5,
+          "dspark_kept": 0,
+          "dspark_drawn": 0,
+          "lookup_kept": 1,
+          "lookup_drawn": 5
+        },
+        {
+          "req": 0,
+          "prompt": 21,
+          "generated": 256,
+          "tg": 40.58,
+          "kept": 12,
+          "drawn": 25,
+          "dspark_kept": 0,
+          "dspark_drawn": 0,
+          "lookup_kept": 12,
+          "lookup_drawn": 25
+        }
+      ],
+      "prompt_read_rows": 6,
+      "warmup_rows": 1
+    },
+    "deltas": {
+      "decode": {
+        "on": 78.0,
+        "off": 39.1,
+        "delta_pct_on_vs_off": 99.49,
+        "ratio_on_over_off": 1.99
+      },
+      "pp2k": {
+        "on": 669.0,
+        "off": 669.0,
+        "delta_pct_on_vs_off": 0.0,
+        "ratio_on_over_off": 1.0
+      },
+      "pp8k": {
+        "on": 1299.0,
+        "off": 1298.0,
+        "delta_pct_on_vs_off": 0.08,
+        "ratio_on_over_off": 1.0
+      }
+    },
+    "layout_on": {
+      "free_mib_by_gpu": {
+        "0": {
+          "free_mib": 671,
+          "note": "the reserve 600 MiB, 64 MiB for drafting"
+        },
+        "1": {
+          "free_mib": 577,
+          "note": "the reserve 600 MiB"
+        },
+        "2": {
+          "free_mib": 617,
+          "note": "the reserve 600 MiB, 32 MiB for drafting"
+        },
+        "3": {
+          "free_mib": 1129,
+          "note": "the reserve 600 MiB, 32 MiB for drafting"
+        },
+        "4": {
+          "free_mib": 751,
+          "note": "the reserve 600 MiB"
+        },
+        "5": {
+          "free_mib": 751,
+          "note": "the reserve 600 MiB, 32 MiB for drafting"
+        },
+        "6": {
+          "free_mib": 1129,
+          "note": "the reserve 600 MiB"
+        },
+        "7": {
+          "free_mib": 2273,
+          "note": "the reserve 600 MiB, 96 MiB for drafting"
+        }
+      },
+      "free_total_mib": 7898,
+      "drafting_scratch_lines": [
+        "CUDA0 reserves 64 MiB for MTP drafting scratch",
+        "CUDA2 reserves 32 MiB for MTP drafting scratch",
+        "CUDA3 reserves 32 MiB for MTP drafting scratch",
+        "CUDA5 reserves 32 MiB for MTP drafting scratch",
+        "CUDA7 reserves 96 MiB for MTP drafting scratch",
+        "CUDA0 reserves 64 MiB for MTP drafting scratch",
+        "CUDA2 reserves 32 MiB for MTP drafting scratch",
+        "CUDA3 reserves 32 MiB for MTP drafting scratch",
+        "CUDA5 reserves 32 MiB for MTP drafting scratch",
+        "CUDA7 reserves 96 MiB for MTP drafting scratch"
+      ],
+      "vram_dev": [
+        {
+          "gpu": 0,
+          "total_mib": 32501.1,
+          "free_mib": 671.1,
+          "drafter_mib": 2424.3
+        },
+        {
+          "gpu": 1,
+          "total_mib": 32501.1,
+          "free_mib": 577.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 2,
+          "total_mib": 32501.1,
+          "free_mib": 617.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 3,
+          "total_mib": 16151.1,
+          "free_mib": 1129.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 4,
+          "total_mib": 16151.1,
+          "free_mib": 751.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 5,
+          "total_mib": 16151.1,
+          "free_mib": 751.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 6,
+          "total_mib": 16151.1,
+          "free_mib": 1129.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 7,
+          "total_mib": 16151.1,
+          "free_mib": 2273.1,
+          "drafter_mib": 96.7
+        }
+      ]
+    },
+    "layout_off": {
+      "free_mib_by_gpu": {
+        "0": {
+          "free_mib": 673,
+          "note": "the reserve 600 MiB, 64 MiB for drafting"
+        },
+        "1": {
+          "free_mib": 573,
+          "note": "the reserve 600 MiB"
+        },
+        "2": {
+          "free_mib": 619,
+          "note": "the reserve 600 MiB, 32 MiB for drafting"
+        },
+        "3": {
+          "free_mib": 1129,
+          "note": "the reserve 600 MiB, 32 MiB for drafting"
+        },
+        "4": {
+          "free_mib": 751,
+          "note": "the reserve 600 MiB"
+        },
+        "5": {
+          "free_mib": 713,
+          "note": "the reserve 600 MiB, 32 MiB for drafting"
+        },
+        "6": {
+          "free_mib": 1091,
+          "note": "the reserve 600 MiB"
+        },
+        "7": {
+          "free_mib": 2239,
+          "note": "the reserve 600 MiB, 96 MiB for drafting"
+        }
+      },
+      "free_total_mib": 7788,
+      "drafting_scratch_lines": [
+        "CUDA0 reserves 64 MiB for MTP drafting scratch",
+        "CUDA2 reserves 32 MiB for MTP drafting scratch",
+        "CUDA3 reserves 32 MiB for MTP drafting scratch",
+        "CUDA5 reserves 32 MiB for MTP drafting scratch",
+        "CUDA7 reserves 96 MiB for MTP drafting scratch",
+        "CUDA0 reserves 64 MiB for MTP drafting scratch",
+        "CUDA2 reserves 32 MiB for MTP drafting scratch",
+        "CUDA3 reserves 32 MiB for MTP drafting scratch",
+        "CUDA5 reserves 32 MiB for MTP drafting scratch",
+        "CUDA7 reserves 96 MiB for MTP drafting scratch"
+      ],
+      "vram_dev": [
+        {
+          "gpu": 0,
+          "total_mib": 32501.1,
+          "free_mib": 673.1,
+          "drafter_mib": 2424.3
+        },
+        {
+          "gpu": 1,
+          "total_mib": 32501.1,
+          "free_mib": 573.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 2,
+          "total_mib": 32501.1,
+          "free_mib": 619.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 3,
+          "total_mib": 16151.1,
+          "free_mib": 1129.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 4,
+          "total_mib": 16151.1,
+          "free_mib": 751.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 5,
+          "total_mib": 16151.1,
+          "free_mib": 713.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 6,
+          "total_mib": 16151.1,
+          "free_mib": 1091.1,
+          "drafter_mib": 0.0
+        },
+        {
+          "gpu": 7,
+          "total_mib": 16151.1,
+          "free_mib": 2239.1,
+          "drafter_mib": 96.7
+        }
+      ]
+    },
+    "free_total_delta_mib_on_minus_off": 110
+  },
+  "api_probes_short": {
+    "on": {
+      "ordinary": {
+        "n_ok": 3,
+        "median": 46.9,
+        "min": 46.0,
+        "max": 47.2,
+        "draft_accepted": 292,
+        "draft_drawn": 472,
+        "draft_pct": 61.86,
+        "prompt_n_values": [
+          43,
+          44,
+          45
+        ]
+      },
+      "code_structured": {
+        "n_ok": 3,
+        "median": 74.6,
+        "min": 72.2,
+        "max": 84.5,
+        "draft_accepted": 505,
+        "draft_drawn": 626,
+        "draft_pct": 80.67,
+        "prompt_n_values": [
+          21,
+          28,
+          29
+        ]
+      },
+      "engine_log": {
+        "requests": 7,
+        "dspark_kept": 799,
+        "dspark_drawn": 1101,
+        "dspark_pct": 72.57,
+        "drafts_kept": 799,
+        "drafts_drawn": 1101,
+        "drafts_pct": 72.57
+      },
+      "vram": {
+        "before": {
+          "sum_used_mib": 170470,
+          "sum_free_mib": 7788,
+          "per_gpu": [
+            {
+              "index": 0,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31828,
+              "free_mib": 673,
+              "power_w": 36.43,
+              "util_pct": 0
+            },
+            {
+              "index": 1,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31928,
+              "free_mib": 573,
+              "power_w": 34.36,
+              "util_pct": 0
+            },
+            {
+              "index": 2,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31882,
+              "free_mib": 619,
+              "power_w": 36.41,
+              "util_pct": 0
+            },
+            {
+              "index": 3,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15022,
+              "free_mib": 1129,
+              "power_w": 38.2,
+              "util_pct": 0
+            },
+            {
+              "index": 4,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15400,
+              "free_mib": 751,
+              "power_w": 38.35,
+              "util_pct": 0
+            },
+            {
+              "index": 5,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15438,
+              "free_mib": 713,
+              "power_w": 41.1,
+              "util_pct": 0
+            },
+            {
+              "index": 6,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15060,
+              "free_mib": 1091,
+              "power_w": 39.38,
+              "util_pct": 0
+            },
+            {
+              "index": 7,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 13912,
+              "free_mib": 2239,
+              "power_w": 37.62,
+              "util_pct": 0
+            }
+          ]
+        },
+        "end": {
+          "sum_used_mib": 170486,
+          "sum_free_mib": 7772,
+          "per_gpu": [
+            {
+              "index": 0,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31830,
+              "free_mib": 671,
+              "power_w": 42.47,
+              "util_pct": 0
+            },
+            {
+              "index": 1,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31930,
+              "free_mib": 571,
+              "power_w": 36.76,
+              "util_pct": 0
+            },
+            {
+              "index": 2,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31884,
+              "free_mib": 617,
+              "power_w": 42.17,
+              "util_pct": 0
+            },
+            {
+              "index": 3,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15024,
+              "free_mib": 1127,
+              "power_w": 43.08,
+              "util_pct": 0
+            },
+            {
+              "index": 4,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15402,
+              "free_mib": 749,
+              "power_w": 44.1,
+              "util_pct": 0
+            },
+            {
+              "index": 5,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15440,
+              "free_mib": 711,
+              "power_w": 46.74,
+              "util_pct": 0
+            },
+            {
+              "index": 6,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15062,
+              "free_mib": 1089,
+              "power_w": 45.03,
+              "util_pct": 0
+            },
+            {
+              "index": 7,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 13914,
+              "free_mib": 2237,
+              "power_w": 43.38,
+              "util_pct": 0
+            }
+          ]
+        }
+      },
+      "cold_start_s": 268.0
+    },
+    "off": {
+      "ordinary": {
+        "n_ok": 3,
+        "median": 39.1,
+        "min": 39.1,
+        "max": 39.2,
+        "draft_accepted": 3,
+        "draft_drawn": 17,
+        "draft_pct": 17.65,
+        "prompt_n_values": [
+          43,
+          44,
+          45
+        ]
+      },
+      "code_structured": {
+        "n_ok": 3,
+        "median": 39.9,
+        "min": 39.6,
+        "max": 40.2,
+        "draft_accepted": 19,
+        "draft_drawn": 46,
+        "draft_pct": 41.3,
+        "prompt_n_values": [
+          21,
+          28,
+          29
+        ]
+      },
+      "engine_log": {
+        "requests": 7,
+        "dspark_kept": 0,
+        "dspark_drawn": 0,
+        "dspark_pct": null,
+        "drafts_kept": 22,
+        "drafts_drawn": 63,
+        "drafts_pct": 34.92
+      },
+      "vram": {
+        "before": {
+          "sum_used_mib": 170424,
+          "sum_free_mib": 7834,
+          "per_gpu": [
+            {
+              "index": 0,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31826,
+              "free_mib": 675,
+              "power_w": 36.52,
+              "util_pct": 0
+            },
+            {
+              "index": 1,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31924,
+              "free_mib": 577,
+              "power_w": 34.45,
+              "util_pct": 0
+            },
+            {
+              "index": 2,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31882,
+              "free_mib": 619,
+              "power_w": 36.42,
+              "util_pct": 0
+            },
+            {
+              "index": 3,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15002,
+              "free_mib": 1149,
+              "power_w": 38.31,
+              "util_pct": 0
+            },
+            {
+              "index": 4,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15380,
+              "free_mib": 771,
+              "power_w": 41.7,
+              "util_pct": 0
+            },
+            {
+              "index": 5,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15438,
+              "free_mib": 713,
+              "power_w": 41.09,
+              "util_pct": 0
+            },
+            {
+              "index": 6,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15060,
+              "free_mib": 1091,
+              "power_w": 39.48,
+              "util_pct": 0
+            },
+            {
+              "index": 7,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 13912,
+              "free_mib": 2239,
+              "power_w": 37.63,
+              "util_pct": 0
+            }
+          ]
+        },
+        "end": {
+          "sum_used_mib": 170440,
+          "sum_free_mib": 7818,
+          "per_gpu": [
+            {
+              "index": 0,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31828,
+              "free_mib": 673,
+              "power_w": 42.47,
+              "util_pct": 0
+            },
+            {
+              "index": 1,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31926,
+              "free_mib": 575,
+              "power_w": 40.01,
+              "util_pct": 0
+            },
+            {
+              "index": 2,
+              "name": "Tesla V100-PCIE-32GB",
+              "total_mib": 32768,
+              "used_mib": 31884,
+              "free_mib": 617,
+              "power_w": 42.46,
+              "util_pct": 0
+            },
+            {
+              "index": 3,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15004,
+              "free_mib": 1147,
+              "power_w": 43.39,
+              "util_pct": 0
+            },
+            {
+              "index": 4,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15382,
+              "free_mib": 769,
+              "power_w": 44.2,
+              "util_pct": 0
+            },
+            {
+              "index": 5,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15440,
+              "free_mib": 711,
+              "power_w": 46.94,
+              "util_pct": 0
+            },
+            {
+              "index": 6,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 15062,
+              "free_mib": 1089,
+              "power_w": 44.94,
+              "util_pct": 0
+            },
+            {
+              "index": 7,
+              "name": "Tesla V100-PCIE-16GB",
+              "total_mib": 16384,
+              "used_mib": 13914,
+              "free_mib": 2237,
+              "power_w": 43.28,
+              "util_pct": 0
+            }
+          ]
+        }
+      },
+      "cold_start_s": 267.0
+    },
+    "deltas": {
+      "ordinary": {
+        "on": 46.9,
+        "off": 39.1,
+        "delta_pct_on_vs_off": 19.95,
+        "ratio_on_over_off": 1.2
+      },
+      "code_structured": {
+        "on": 74.6,
+        "off": 39.9,
+        "delta_pct_on_vs_off": 86.97,
+        "ratio_on_over_off": 1.87
+      }
+    }
+  },
+  "api_probes_depth": {
+    "cases": {
+      "64k": {
+        "on": {
+          "label": "DEPTH_64K",
+          "expected_prompt_n": 65535,
+          "prompt_n_cold": 65535,
+          "prompt_n_repeat": 65535,
+          "spec_sha256": "8143608af6a5a0d31242530605b038259c4dfc0638c3b839ea77cd18657f91e8",
+          "cold_cached_tokens": 0,
+          "repeat_cached_tokens": 65534,
+          "cold_prompt_ms": 38884.6,
+          "repeat_prompt_ms": 36.9,
+          "cold_prompt_per_second": 1685.4,
+          "repeat_prompt_per_second": 27.1,
+          "cold_predicted_ms": 4274.7,
+          "repeat_predicted_ms": 4291.4,
+          "cold_tg": 59.9,
+          "repeat_tg": 59.7,
+          "cold_draft_accepted": 166,
+          "cold_draft_drawn": 215,
+          "repeat_draft_accepted": 166,
+          "repeat_draft_drawn": 217,
+          "cold_wall_s": 43.196,
+          "repeat_wall_s": 4.395
+        },
+        "off": {
+          "label": "DEPTH_64K",
+          "expected_prompt_n": 65534,
+          "prompt_n_cold": 65534,
+          "prompt_n_repeat": 65534,
+          "spec_sha256": "f0fc3410381b29e811661d18547bedeecc9d7c0b704645c3609dc48defdb8de5",
+          "cold_cached_tokens": 0,
+          "repeat_cached_tokens": 65533,
+          "cold_prompt_ms": 38946.4,
+          "repeat_prompt_ms": 36.8,
+          "cold_prompt_per_second": 1682.7,
+          "repeat_prompt_per_second": 27.2,
+          "cold_predicted_ms": 6065.9,
+          "repeat_predicted_ms": 5681.8,
+          "cold_tg": 42.2,
+          "repeat_tg": 45.1,
+          "cold_draft_accepted": 70,
+          "cold_draft_drawn": 116,
+          "repeat_draft_accepted": 89,
+          "repeat_draft_drawn": 146,
+          "cold_wall_s": 45.043,
+          "repeat_wall_s": 5.769
+        },
+        "deltas": {
+          "cold_pp": {
+            "on": 1685.4,
+            "off": 1682.7,
+            "delta_pct_on_vs_off": 0.16,
+            "ratio_on_over_off": 1.0
+          },
+          "cold_tg": {
+            "on": 59.9,
+            "off": 42.2,
+            "delta_pct_on_vs_off": 41.94,
+            "ratio_on_over_off": 1.42
+          },
+          "repeat_tg": {
+            "on": 59.7,
+            "off": 45.1,
+            "delta_pct_on_vs_off": 32.37,
+            "ratio_on_over_off": 1.32
+          },
+          "repeat_read_ms": {
+            "on": 36.9,
+            "off": 36.8,
+            "delta_pct_on_vs_off": 0.27,
+            "ratio_on_over_off": 1.0
+          }
+        }
+      },
+      "256k": {
+        "on": {
+          "label": "DEPTH_256K",
+          "expected_prompt_n": 262143,
+          "prompt_n_cold": 262143,
+          "prompt_n_repeat": 262143,
+          "spec_sha256": "c10ad9e60aa04137f01079d55aa8e0b0e4f33cd543587f32621a1629e312c463",
+          "cold_cached_tokens": 0,
+          "repeat_cached_tokens": 262142,
+          "cold_prompt_ms": 166545.5,
+          "repeat_prompt_ms": 36.3,
+          "cold_prompt_per_second": 1574.0,
+          "repeat_prompt_per_second": 27.5,
+          "cold_predicted_ms": 4212.7,
+          "repeat_predicted_ms": 4204.9,
+          "cold_tg": 60.8,
+          "repeat_tg": 60.9,
+          "cold_draft_accepted": 177,
+          "cold_draft_drawn": 232,
+          "repeat_draft_accepted": 177,
+          "repeat_draft_drawn": 232,
+          "cold_wall_s": 170.88,
+          "repeat_wall_s": 4.364
+        },
+        "off": {
+          "label": "DEPTH_256K",
+          "expected_prompt_n": 262143,
+          "prompt_n_cold": 262143,
+          "prompt_n_repeat": 262143,
+          "spec_sha256": "9842a1c7c62f01c8e9314aa72b99af1dc33e9624f020777a044cf2bbc20455e2",
+          "cold_cached_tokens": 0,
+          "repeat_cached_tokens": 262142,
+          "cold_prompt_ms": 166770.0,
+          "repeat_prompt_ms": 36.4,
+          "cold_prompt_per_second": 1571.9,
+          "repeat_prompt_per_second": 27.5,
+          "cold_predicted_ms": 5791.2,
+          "repeat_predicted_ms": 5785.1,
+          "cold_tg": 44.2,
+          "repeat_tg": 44.3,
+          "cold_draft_accepted": 92,
+          "cold_draft_drawn": 147,
+          "repeat_draft_accepted": 92,
+          "repeat_draft_drawn": 147,
+          "cold_wall_s": 172.688,
+          "repeat_wall_s": 5.941
+        },
+        "deltas": {
+          "cold_pp": {
+            "on": 1574.0,
+            "off": 1571.9,
+            "delta_pct_on_vs_off": 0.13,
+            "ratio_on_over_off": 1.0
+          },
+          "cold_tg": {
+            "on": 60.8,
+            "off": 44.2,
+            "delta_pct_on_vs_off": 37.56,
+            "ratio_on_over_off": 1.38
+          },
+          "repeat_tg": {
+            "on": 60.9,
+            "off": 44.3,
+            "delta_pct_on_vs_off": 37.47,
+            "ratio_on_over_off": 1.37
+          },
+          "repeat_read_ms": {
+            "on": 36.3,
+            "off": 36.4,
+            "delta_pct_on_vs_off": -0.27,
+            "ratio_on_over_off": 1.0
+          }
+        }
+      }
+    },
+    "engine_log": {
+      "on": {
+        "requests": 5,
+        "dspark_kept": 597,
+        "dspark_drawn": 732,
+        "dspark_pct": 81.56,
+        "drafts_kept": 688,
+        "drafts_drawn": 899,
+        "drafts_pct": 76.53,
+        "cold_start_s": 268.0
+      },
+      "off": {
+        "requests": 5,
+        "dspark_kept": 0,
+        "dspark_drawn": 0,
+        "dspark_pct": null,
+        "drafts_kept": 343,
+        "drafts_drawn": 556,
+        "drafts_pct": 61.69,
+        "cold_start_s": 267.0
+      },
+      "on_lookup": {
+        "kept": 91,
+        "drawn": 167,
+        "pct": 54.49
+      },
+      "off_lookup": {
+        "kept": 343,
+        "drawn": 556,
+        "pct": 61.69
+      }
+    },
+    "vram": {
+      "on_after_depth": {
+        "sum_used_mib": 171516,
+        "sum_free_mib": 6742,
+        "per_gpu": [
+          {
+            "index": 0,
+            "name": "Tesla V100-PCIE-32GB",
+            "total_mib": 32768,
+            "used_mib": 31978,
+            "free_mib": 523,
+            "power_w": 44.49,
+            "util_pct": 37
+          },
+          {
+            "index": 1,
+            "name": "Tesla V100-PCIE-32GB",
+            "total_mib": 32768,
+            "used_mib": 32048,
+            "free_mib": 453,
+            "power_w": 36.27,
+            "util_pct": 32
+          },
+          {
+            "index": 2,
+            "name": "Tesla V100-PCIE-32GB",
+            "total_mib": 32768,
+            "used_mib": 32030,
+            "free_mib": 471,
+            "power_w": 44.19,
+            "util_pct": 53
+          },
+          {
+            "index": 3,
+            "name": "Tesla V100-PCIE-16GB",
+            "total_mib": 16384,
+            "used_mib": 15142,
+            "free_mib": 1009,
+            "power_w": 43.76,
+            "util_pct": 67
+          },
+          {
+            "index": 4,
+            "name": "Tesla V100-PCIE-16GB",
+            "total_mib": 16384,
+            "used_mib": 15520,
+            "free_mib": 631,
+            "power_w": 44.47,
+            "util_pct": 66
+          },
+          {
+            "index": 5,
+            "name": "Tesla V100-PCIE-16GB",
+            "total_mib": 16384,
+            "used_mib": 15558,
+            "free_mib": 593,
+            "power_w": 47.39,
+            "util_pct": 81
+          },
+          {
+            "index": 6,
+            "name": "Tesla V100-PCIE-16GB",
+            "total_mib": 16384,
+            "used_mib": 15180,
+            "free_mib": 971,
+            "power_w": 45.03,
+            "util_pct": 81
+          },
+          {
+            "index": 7,
+            "name": "Tesla V100-PCIE-16GB",
+            "total_mib": 16384,
+            "used_mib": 14060,
+            "free_mib": 2091,
+            "power_w": 43.47,
+            "util_pct": 63
+          }
+        ]
+      },
+      "off_after_depth": {
+        "sum_used_mib": 171406,
+        "sum_free_mib": 6852,
+        "per_gpu": [
+          {
+            "index": 0,
+            "name": "Tesla V100-PCIE-32GB",
+            "total_mib": 32768,
+            "used_mib": 31980,
+            "free_mib": 521,
+            "power_w": 44.27,
+            "util_pct": 35
+          },
+          {
+            "index": 1,
+            "name": "Tesla V100-PCIE-32GB",
+            "total_mib": 32768,
+            "used_mib": 32044,
+            "free_mib": 457,
+            "power_w": 41.07,
+            "util_pct": 34
+          },
+          {
+            "index": 2,
+            "name": "Tesla V100-PCIE-32GB",
+            "total_mib": 32768,
+            "used_mib": 32032,
+            "free_mib": 469,
+            "power_w": 44.17,
+            "util_pct": 57
+          },
+          {
+            "index": 3,
+            "name": "Tesla V100-PCIE-16GB",
+            "total_mib": 16384,
+            "used_mib": 15142,
+            "free_mib": 1009,
+            "power_w": 43.94,
+            "util_pct": 49
+          },
+          {
+            "index": 4,
+            "name": "Tesla V100-PCIE-16GB",
+            "total_mib": 16384,
+            "used_mib": 15520,
+            "free_mib": 631,
+            "power_w": 44.65,
+            "util_pct": 72
+          },
+          {
+            "index": 5,
+            "name": "Tesla V100-PCIE-16GB",
+            "total_mib": 16384,
+            "used_mib": 15520,
+            "free_mib": 631,
+            "power_w": 47.77,
+            "util_pct": 88
+          },
+          {
+            "index": 6,
+            "name": "Tesla V100-PCIE-16GB",
+            "total_mib": 16384,
+            "used_mib": 15142,
+            "free_mib": 1009,
+            "power_w": 45.58,
+            "util_pct": 88
+          },
+          {
+            "index": 7,
+            "name": "Tesla V100-PCIE-16GB",
+            "total_mib": 16384,
+            "used_mib": 14026,
+            "free_mib": 2125,
+            "power_w": 43.55,
+            "util_pct": 72
+          }
+        ]
+      },
+      "used_delta_on_minus_off_mib": 110
+    }
+  },
+  "d3_real_use": {
+    "captured_at_host": "2026-12-27 22:11:18 EST",
+    "meter": {
+      "requests": 2873,
+      "prompt_total": 755650036,
+      "uncached": 32767968,
+      "cached": 722882068,
+      "cached_pct": 95.66,
+      "output": 3294665,
+      "elapsed_days": 10.97,
+      "elapsed_hours": 263.3,
+      "daily_rows": [
+        {
+          "day": "2026-12-16",
+          "requests": 1,
+          "prompt": 36,
+          "cached": 0,
+          "output": 18,
+          "cached_pct": 0.0
+        },
+        {
+          "day": "2026-12-17",
+          "requests": 143,
+          "prompt": 25988418,
+          "cached": 25155059,
+          "output": 154311,
+          "cached_pct": 96.79
+        },
+        {
+          "day": "2026-12-19",
+          "requests": 211,
+          "prompt": 28755270,
+          "cached": 11603679,
+          "output": 343910,
+          "cached_pct": 40.35
+        },
+        {
+          "day": "2026-12-20",
+          "requests": 438,
+          "prompt": 152432488,
+          "cached": 145612241,
+          "output": 562624,
+          "cached_pct": 95.53
+        },
+        {
+          "day": "2026-12-21",
+          "requests": 789,
+          "prompt": 233397248,
+          "cached": 231615657,
+          "output": 975832,
+          "cached_pct": 99.24
+        },
+        {
+          "day": "2026-12-22",
+          "requests": 358,
+          "prompt": 126778123,
+          "cached": 124804968,
+          "output": 461092,
+          "cached_pct": 98.44
+        },
+        {
+          "day": "2026-12-23",
+          "requests": 373,
+          "prompt": 96134733,
+          "cached": 94999066,
+          "output": 158448,
+          "cached_pct": 98.82
+        },
+        {
+          "day": "2026-12-24",
+          "requests": 44,
+          "prompt": 5249606,
+          "cached": 5112909,
+          "output": 84832,
+          "cached_pct": 97.4
+        },
+        {
+          "day": "2026-12-26",
+          "requests": 7,
+          "prompt": 866,
+          "cached": 77,
+          "output": 491,
+          "cached_pct": 8.89
+        },
+        {
+          "day": "2026-12-27",
+          "requests": 509,
+          "prompt": 86913248,
+          "cached": 83978412,
+          "output": 553107,
+          "cached_pct": 96.62
+        }
+      ]
+    },
+    "server_log": {
+      "parsed": 362,
+      "decode_median": 61.4,
+      "decode_p10": 31.0,
+      "decode_p90": 81.1,
+      "cache_median_pct": 100.0,
+      "cache_min_pct": 99.6,
+      "cold_start_s": 266,
+      "current_run_done_count": 1,
+      "engine_wait_max_s": null,
+      "warning_wait_count": 0,
+      "reasons": {
+        "stop, cancel=False": 347,
+        "length, cancel=False": 13,
+        "disconnect, cancel=True": 2
+      },
+      "sample_done_latest": [
+        "21:48:53 [maya] done: 504 tokens in 9 s (61.7 tok/s) (stop, cancel=False), expert cache 100.0% hit",
+        "21:49:06 [maya] done: 553 tokens in 11 s (60.0 tok/s) (stop, cancel=False), expert cache 100.0% hit",
+        "22:11:16 [maya] done: 1509 tokens in 376 s (60.6 tok/s) (stop, cancel=False), expert cache 100.0% hit"
+      ],
+      "parallel_lines": [
+        "13:40:36 [maya] 3 conversations at once (--parallel)",
+        "13:52:06 [maya] 3 conversations at once (--parallel)",
+        "14:49:46 [maya] 3 conversations at once (--parallel)",
+        "21:00:36 [maya] 3 conversations at once (--parallel)",
+        "21:39:58 [maya] 3 conversations at once (--parallel)",
+        "22:03:45 [maya] 3 conversations at once (--parallel)"
+      ]
+    },
+    "engine_production_recent": {
+      "segments": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "requests": 344,
+      "prompt_total": 86227144,
+      "reused_total": 83974137,
+      "reuse_pct": 97.39,
+      "drafts_kept": 342687,
+      "drafts_drawn": 457957,
+      "draft_pct": 74.83,
+      "dspark_kept": 312670,
+      "dspark_drawn": 421789,
+      "dspark_pct": 74.13,
+      "lookup_kept": 30017,
+      "lookup_drawn": 36168,
+      "lookup_pct": 82.99,
+      "requests_ge_100k": 310,
+      "requests_ge_512k": 0,
+      "max_prompt": 444904,
+      "max_prompt_req": 1,
+      "max_prompt_line": "maya ds4 serve: request 1: prompt 444904 tokens = 0 reused + 444904 read in 350695 ms (1268.6 tok/s), 1509 generated in 24910 ms (60.58 tok/s, 0 conversations running; drafts 1067 of 1339 kept, DSpark 1026 of 1271, lookup 41 of 68)"
+    },
+    "old_server_log_stale": {
+      "parsed": 1266,
+      "decode_median": 53.1,
+      "engine_wait_max_s": 272,
+      "warning_wait_max_s": 253,
+      "warning_wait_count": 6,
+      "note": "old /home/owner/dsv4-1214-server.log stale Dec-26 output; kept separately, not current"
+    },
+    "gap": {
+      "captured_at_host": "2026-12-27 22:11:18 EST",
+      "since_epoch": 1797479579.6127422,
+      "since_iso_utc": "2026-12-17T03:52:59.612742+00:00",
+      "elapsed_days": 10.97,
+      "elapsed_hours": 263.3,
+      "requests": 2873,
+      "uncached_input_cache_miss": 32767968,
+      "cached_input_cache_hit": 722882068,
+      "prompt_total": 755650036,
+      "cached_pct": 95.66,
+      "output": 3294665,
+      "avg_prompt_per_request": 263017.8,
+      "avg_output_per_request": 1146.8,
+      "peak_bands_nonzero": false,
+      "peak_bands": {
+        "input": 0,
+        "cached": 0,
+        "output": 0,
+        "requests": 0
+      },
+      "rates_usd_per_mtok": {
+        "off_peak": {
+          "hit": 0.003,
+          "miss": 0.15,
+          "out": 0.6
+        },
+        "peak": {
+          "hit": 0.006,
+          "miss": 0.3,
+          "out": 1.2
+        }
+      },
+      "api_bill_off_peak": {
+        "hit_usd": 2.1686,
+        "miss_usd": 4.9152,
+        "output_usd": 1.9768,
+        "total_usd": 9.0606,
+        "total_usd_2dp": 9.06
+      },
+      "api_bill_peak": {
+        "hit_usd": 4.3373,
+        "miss_usd": 9.8304,
+        "output_usd": 3.9536,
+        "total_usd": 18.1213,
+        "total_usd_2dp": 18.12
+      },
+      "electricity": {
+        "idle_300w_usd": 11.8487,
+        "bench_667w_usd": 26.3437,
+        "idle_300w_usd_2dp": 11.85,
+        "bench_667w_usd_2dp": 26.34,
+        "live_idle_snapshot_w_gpus_only": 352.46,
+        "live_idle_snapshot_usd": 13.9207,
+        "live_idle_snapshot_usd_2dp": 13.92
+      },
+      "power_basis": {
+        "bench_w": 667,
+        "idle_w": 300,
+        "usd_per_kwh": 0.15,
+        "source": "06-benchmarks/video-04/RESULTS.md / PROJECT-STATE changelog 32 (measured 8-card mixed rig, GPUs-only) + stated $0.15/kWh",
+        "honesty": "GPUs-only; excludes host CPU/RAM/fans; rig shared; range not invoice; live idle snapshot is GPUs-only reading at capture"
+      },
+      "daily_aggregated": [
+        {
+          "day": "2026-12-16",
+          "requests": 1,
+          "prompt": 36,
+          "cached": 0,
+          "uncached": 36,
+          "cached_pct": 0.0,
+          "output": 18,
+          "clients": [
+            "curl"
+          ]
+        },
+        {
+          "day": "2026-12-17",
+          "requests": 143,
+          "prompt": 25988418,
+          "cached": 25155059,
+          "uncached": 833359,
+          "cached_pct": 96.79,
+          "output": 154311,
+          "clients": [
+            "curl",
+            "opencode"
+          ]
+        },
+        {
+          "day": "2026-12-19",
+          "requests": 211,
+          "prompt": 28755270,
+          "cached": 11603679,
+          "uncached": 17151591,
+          "cached_pct": 40.35,
+          "output": 343910,
+          "clients": [
+            "web",
+            "opencode"
+          ]
+        },
+        {
+          "day": "2026-12-20",
+          "requests": 438,
+          "prompt": 152432488,
+          "cached": 145612241,
+          "uncached": 6820247,
+          "cached_pct": 95.53,
+          "output": 562624,
+          "clients": [
+            "opencode",
+            "Python-urllib"
+          ]
+        },
+        {
+          "day": "2026-12-21",
+          "requests": 789,
+          "prompt": 233397248,
+          "cached": 231615657,
+          "uncached": 1781591,
+          "cached_pct": 99.24,
+          "output": 975832,
+          "clients": [
+            "opencode",
+            "curl",
+            "Python-urllib"
+          ]
+        },
+        {
+          "day": "2026-12-22",
+          "requests": 358,
+          "prompt": 126778123,
+          "cached": 124804968,
+          "uncached": 1973155,
+          "cached_pct": 98.44,
+          "output": 461092,
+          "clients": [
+            "opencode",
+            "Python-urllib"
+          ]
+        },
+        {
+          "day": "2026-12-23",
+          "requests": 373,
+          "prompt": 96134733,
+          "cached": 94999066,
+          "uncached": 1135667,
+          "cached_pct": 98.82,
+          "output": 158448,
+          "clients": [
+            "opencode"
+          ]
+        },
+        {
+          "day": "2026-12-24",
+          "requests": 44,
+          "prompt": 5249606,
+          "cached": 5112909,
+          "uncached": 136697,
+          "cached_pct": 97.4,
+          "output": 84832,
+          "clients": [
+            "opencode",
+            "curl"
+          ]
+        },
+        {
+          "day": "2026-12-26",
+          "requests": 7,
+          "prompt": 866,
+          "cached": 77,
+          "uncached": 789,
+          "cached_pct": 8.89,
+          "output": 491,
+          "clients": [
+            "opencode",
+            "curl",
+            "web"
+          ]
+        },
+        {
+          "day": "2026-12-27",
+          "requests": 509,
+          "prompt": 86913248,
+          "cached": 83978412,
+          "uncached": 2934836,
+          "cached_pct": 96.62,
+          "output": 553107,
+          "clients": [
+            "opencode",
+            "Python-urllib",
+            "curl"
+          ]
+        }
+      ],
+      "daily_sum_requests": 2873,
+      "daily_sum_prompt": 755650036,
+      "daily_sum_cached": 722882068,
+      "daily_sum_output": 3294665,
+      "concurrency_local_slots": 3,
+      "concurrency_api_limit": 2500,
+      "model_identity": {
+        "local_load_name": "dsv4-1214",
+        "local_model_label": "DeepSeek V4.1 1214 · Maya-S",
+        "engine_version": "1.2.43",
+        "official_model_id": "deepseek-flash",
+        "official_model_version": "DeepSeek-V4.1-Flash-1214",
+        "official_pricing_url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "official_rate_limit_url": "https://api-docs.deepseek.com/quick_start/rate_limit"
+      },
+      "api_throughput_published": false,
+      "gap_summary": {
+        "model_gap": 0,
+        "same_checkpoint": true,
+        "off_peak_api_usd": 9.06,
+        "peak_api_usd": 18.12,
+        "idle_power_usd": 11.85,
+        "bench_power_usd": 26.34,
+        "live_idle_snapshot_w": 352.46,
+        "live_idle_snapshot_usd": 13.92,
+        "concurrency_ratio": "3 local slots vs 2500 published API concurrency",
+        "note": "Calculations, not invoices; local power range brackets the API bill; paid API tok/s not published."
+      },
+      "captured_at_epoch": 1798427478.1110141,
+      "captured_at_iso_utc": "2026-12-28T03:11:18.111014+00:00"
+    }
+  },
+  "config": {
+    "live_config_md5_final": "03b4988f63d73c08ee92272df81ce5f5",
+    "expected_md5": "03b4988f63d73c08ee92272df81ce5f5",
+    "health_final": {
+      "status": "ok",
+      "max_context": 1048576,
+      "model": "dsv4-1214",
+      "max_text_file": 4194304,
+      "model_label": "DeepSeek V4.1 1214 · Maya-S",
+      "images": true,
+      "api_key": false,
+      "defaults": {
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "reasoning_effort": "high"
+      },
+      "videos": false,
+      "version": "1.2.43",
+      "mcp_tools": true,
+      "unloaded": false,
+      "history_thinking": false,
+      "ablate": {
+        "available": true,
+        "default": false,
+        "why": ""
+      }
+    },
+    "props_final": {
+      "total_slots": 3,
+      "model_alias": "dsv4-1214",
+      "n_ctx": 1048576,
+      "params": {
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "n_predict": -1
+      },
+      "modalities": {
+        "vision": true
+      },
+      "is_sleeping": false,
+      "model_path": "/home/owner/Maya-data/models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-S/maya-ds4",
+      "build_info": "Strata ds4-0.1"
+    },
+    "service_unit": {
+      "ActiveState": "active",
+      "SubState": "running",
+      "ExecMainPID": "671784",
+      "ExecStart": "{ path=/home/owner/project-maya/.venv/bin/python ; argv[]=/home/owner/project-maya/.venv/bin/python /home/owner/project-maya/maya.py --config /home/owner/project-maya/maya-dsv4-1214.json --port 8090 --mcp-config /home/owner/project-maya/mcp-servers.json ; ignore_errors=no ; start_time=[Sun 2026-12-27 21:59:18 EST] ; stop_time=[n/a] ; pid=671784 ; code=(null) ; status=0/0 }",
+      "WorkingDirectory": "/home/owner/project-maya",
+      "StandardOutput": "append",
+      "StandardError": "append",
+      "FragmentPath": "/home/owner/.config/systemd/user/maya-ds4.service"
+    }
+  }
+}

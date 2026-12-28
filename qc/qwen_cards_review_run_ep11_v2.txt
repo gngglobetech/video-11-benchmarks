@@ -1,0 +1,114 @@
+
+===== title-open elapsed=0.83s usage={'completion_tokens': 55, 'prompt_tokens': 1257, 'total_tokens': 1312, 'prompt_tokens_details': {'cached_tokens': 1256}} finish=stop =====
+VERDICT: PASS
+All text is legible at 100% and readable when scaled. Spelling is correct. No clipping, collisions, or overlapping. Text is fully contained within panels. Footer not covered. No garbled pseudo-text or artifacts.
+wrote /tmp/qwen_ep11_card_v2_title-open.json
+
+===== claim-map elapsed=1.51s usage={'completion_tokens': 55, 'prompt_tokens': 1211, 'total_tokens': 1266, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+
+All text legible at 100% and scalable; no clipping, collisions, or overlaps. Spelling correct. Footer visible. Panels contain only specified content. No artifacts or garbled text. Diagram arrows and boxes properly rendered.
+wrote /tmp/qwen_ep11_card_v2_claim-map.json
+
+===== x-spill-case elapsed=1.45s usage={'completion_tokens': 50, 'prompt_tokens': 1258, 'total_tokens': 1308, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+
+All text legible at 100% and scalable, correctly spelled, no clipping, collisions, or overlaps. Panels fully contained, footer not covered. No garbled text or artifacts. Content matches expected.
+wrote /tmp/qwen_ep11_card_v2_x-spill-case.json
+
+===== claims-vs-boundary elapsed=1.47s usage={'completion_tokens': 53, 'prompt_tokens': 1217, 'total_tokens': 1270, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text legible at 100%, readable when scaled, spelled correctly, no clipping/overflow/collisions, footer sources visible. No garbled text or artifacts. Layout clean, claims table and stats clearly presented.
+wrote /tmp/qwen_ep11_card_v2_claims-vs-boundary.json
+
+===== rig-sheet elapsed=1.52s usage={'completion_tokens': 54, 'prompt_tokens': 1253, 'total_tokens': 1307, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text legible at 100% and readable when scaled. Spelling correct. No clipping, overflow, or overlapping. Config md5 matches. Service details accurate. Footer not covered. No artifacts or garbled text.
+wrote /tmp/qwen_ep11_card_v2_rig-sheet.json
+
+===== method-ab elapsed=0.64s usage={'completion_tokens': 44, 'prompt_tokens': 1187, 'total_tokens': 1231, 'prompt_tokens_details': {'cached_tokens': 1186}} finish=stop =====
+VERDICT: PASS
+All text legible at 100%, no clipping, no overlaps, footer clear, spelling correct, no artifacts. Visible panels show distinct method contrasts with no garbled text.
+wrote /tmp/qwen_ep11_card_v2_method-ab.json
+
+===== ab-table-core elapsed=0.82s usage={'completion_tokens': 59, 'prompt_tokens': 1260, 'total_tokens': 1319, 'prompt_tokens_details': {'cached_tokens': 1259}} finish=stop =====
+VERDICT: PASS
+All text is legible at 100% and readable when scaled. No clipping, overflow, collisions, or duplicate overlapping text. Text is fully inside panels. Footer not covered. No garbled pseudo-text or artifacts. Data matches expected content exactly.
+wrote /tmp/qwen_ep11_card_v2_ab-table-core.json
+
+===== ab-table-context elapsed=1.21s usage={'completion_tokens': 32, 'prompt_tokens': 1383, 'total_tokens': 1415, 'prompt_tokens_details': {'cached_tokens': 369}} finish=stop =====
+VERDICT: PASS
+All text legible, correctly spelled, no clipping, no artifacts, no overlapping, footer visible, data matches expected values.
+wrote /tmp/qwen_ep11_card_v2_ab-table-context.json
+
+===== ab-acceptance-vram elapsed=1.57s usage={'completion_tokens': 59, 'prompt_tokens': 1300, 'total_tokens': 1359, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text is legible at 100% and readable when scaled. Spelling is correct. No clipping, overflow, collisions, or duplicate overlapping text. Text is fully contained within panels. Footer not covered. No garbled pseudo-text or artifacts.
+wrote /tmp/qwen_ep11_card_v2_ab-acceptance-vram.json
+
+===== decode-delta elapsed=0.71s usage={'completion_tokens': 50, 'prompt_tokens': 1298, 'total_tokens': 1348, 'prompt_tokens_details': {'cached_tokens': 1297}} finish=stop =====
+VERDICT: PASS
+All text legible at 100% and readable when scaled. No clipping, overflow, or collisions. Percentages and values match expected data. Footer and labels clear. No artifacts or garbled text.
+wrote /tmp/qwen_ep11_card_v2_decode-delta.json
+
+===== draft-counts elapsed=0.7s usage={'completion_tokens': 49, 'prompt_tokens': 1298, 'total_tokens': 1347, 'prompt_tokens_details': {'cached_tokens': 1297}} finish=stop =====
+VERDICT: PASS
+All text legible at 100% and readable when scaled. No clipping, overflow, or overlapping. Spelling correct. Panels fully visible. Footer not covered. No artifacts or garbled text.
+wrote /tmp/qwen_ep11_card_v2_draft-counts.json
+
+===== verdict-conditional elapsed=0.81s usage={'completion_tokens': 59, 'prompt_tokens': 1204, 'total_tokens': 1263, 'prompt_tokens_details': {'cached_tokens': 1203}} finish=stop =====
+VERDICT: PASS
+
+All text is legible at 100% and readable when scaled. Spelling is correct. No clipping, overflow, collisions, or overlapping text. Text inside panels and canvas is intact. Footer not covered. No garbled pseudo-text or artifacts.
+wrote /tmp/qwen_ep11_card_v2_verdict-conditional.json
+
+===== meter-daily elapsed=1.44s usage={'completion_tokens': 46, 'prompt_tokens': 1288, 'total_tokens': 1334, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text legible, no clipping, collisions, or artifacts. Numbers accurate, table rows distinct. Footer and headers unobstructed. No garbled text or overflow. Meter data consistent.
+wrote /tmp/qwen_ep11_card_v2_meter-daily.json
+
+===== server-log elapsed=2.32s usage={'completion_tokens': 122, 'prompt_tokens': 1272, 'total_tokens': 1394, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+
+All text is legible at 100% and readable when scaled. Metrics match expected values: median 61.4, p10 31.0, p90 81.1, cache 100.0%, cold 266s. Facts panel shows 362 parsed, 3 conversations, no current waits. Verbatim line matches. Bottom line max prompt 444,904 req 1. No clipping, overflow, collisions, or artifacts. Text fully contained within panels.
+wrote /tmp/qwen_ep11_card_v2_server-log.json
+
+===== engine-dspark elapsed=1.41s usage={'completion_tokens': 44, 'prompt_tokens': 1346, 'total_tokens': 1390, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text legible at 100% and scalable, no clipping, spelling correct, no overlaps or artifacts. Footer visible, data fields intact, metrics clear and properly formatted.
+wrote /tmp/qwen_ep11_card_v2_engine-dspark.json
+
+===== boundary-fits-spills elapsed=1.4s usage={'completion_tokens': 44, 'prompt_tokens': 1239, 'total_tokens': 1283, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text legible, correctly spelled, no clipping, collisions, or artifacts. Layout clear, footer visible, no garbled pseudo-text. Data contrasts accurately presented. No invented defects.
+wrote /tmp/qwen_ep11_card_v2_boundary-fits-spills.json
+
+===== limits-map elapsed=1.41s usage={'completion_tokens': 47, 'prompt_tokens': 1206, 'total_tokens': 1253, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text legible and readable at 100%; no clipping, overflow, or collisions. Spelling correct. Footer visible. No garbled text or artifacts. Content matches expected limits map.
+wrote /tmp/qwen_ep11_card_v2_limits-map.json
+
+===== caveats-method elapsed=0.71s usage={'completion_tokens': 50, 'prompt_tokens': 1173, 'total_tokens': 1223, 'prompt_tokens_details': {'cached_tokens': 1172}} finish=stop =====
+VERDICT: PASS
+All text legible at 100% and readable when scaled. No clipping, overflow, collisions, or duplicate text. Footer visible. No garbled text or artifacts. Content matches expected method caveats.
+wrote /tmp/qwen_ep11_card_v2_caveats-method.json
+
+===== caveats-limits elapsed=1.47s usage={'completion_tokens': 53, 'prompt_tokens': 1186, 'total_tokens': 1239, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text is legible at 100% and readable when scaled. No clipping, overflow, collisions, or overlapping. Spelling correct. Footer visible. No garbled text or artifacts. Panels and footer not covered.
+wrote /tmp/qwen_ep11_card_v2_caveats-limits.json
+
+===== gap-pricing elapsed=1.47s usage={'completion_tokens': 48, 'prompt_tokens': 1241, 'total_tokens': 1289, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text legible at 100% scale, correctly spelled, no clipping, collisions, or artifacts. Pricing table, sources, and footer fully visible and readable. No garbled pseudo-text.
+wrote /tmp/qwen_ep11_card_v2_gap-pricing.json
+
+===== gap-receipt elapsed=1.44s usage={'completion_tokens': 49, 'prompt_tokens': 1229, 'total_tokens': 1278, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text legible, correctly spelled, no clipping or overlaps. Prices and power data match. Footer visible. No artifacts. Verdict section accurate. Panel text readable at 100% and scaled.
+wrote /tmp/qwen_ep11_card_v2_gap-receipt.json
+
+===== gap-endcard elapsed=1.49s usage={'completion_tokens': 54, 'prompt_tokens': 1194, 'total_tokens': 1248, 'prompt_tokens_details': {'cached_tokens': 0}} finish=stop =====
+VERDICT: PASS
+All text is legible at 100% and readable when scaled. No clipping, overflow, collisions, or duplicate overlapping text. Text is inside panels/canvas. Footer not covered. No garbled pseudo-text or artifacts.
+wrote /tmp/qwen_ep11_card_v2_gap-endcard.json

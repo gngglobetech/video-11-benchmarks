@@ -1,0 +1,14 @@
+transcript: render-transcript-ep11.json; segments=273; seconds=821.7744375; span 0.00s .. 820.74s
+expected tokens: 148; missing: 0
+missing: (none)
+
+cosmetic ASR homophones/phonetic spellings observed (documented; audio verified separately):
+  DeepSeq/deep seek (ASR homophone for DeepSeek; audio verified in samples/chapters)
+  Quinn/QUEN (ASR phonetic spelling for Qwen; audio says Kwen, samples verified)
+  servicing/servicy AI (ASR phonetic approximation of servasyy_ai handle; card shows exact handle)
+  pros (ASR homophone for prose)
+  fit's/Fitz (ASR contraction/phonetic slip from fits V R A M; audio spells letters)
+  VRM (ASR dropped letter in spelled-out V R A M for VRAM)
+  field's (ASR apostrophe typo for fields)
+  system D (ASR rendering of spoken system D for systemd)
+  Lepilai/Lapili (ASR phonetic spelling for Lapilli)

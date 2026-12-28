@@ -1,0 +1,363 @@
+{
+  "voice": "am_michael",
+  "default_speed": 1.06,
+  "max_speed": 1.15,
+  "natural_gap_s": 0.25,
+  "chapters": [
+    {
+      "key": "coldopen",
+      "title": "1. Cold open — the claim",
+      "speed": 1.15,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-coldopen-p01.wav",
+          "duration_s": 30.8895,
+          "words": 80,
+          "wpm": 155.4,
+          "speed": "existing",
+          "bytes": 1482776,
+          "tts_text": "Speculative decoding is sold as the easy speedup for old Tesla V one hundreds. A small drafter guesses several tokens ahead, the big model checks them in one pass, and accepted guesses turn one decode step into several. The catch is that word, accepted. Missed guesses, or draft memory pushing experts out of VRAM, can turn the speedup into a slowdown. Today I test Deep-Seak's Dee Spark on one pack, one rig, same settings, on and off. Not a marketing peak: both ways."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-coldopen-p02.wav",
+          "duration_s": 34.1087,
+          "words": 79,
+          "wpm": 139.0,
+          "speed": "existing",
+          "bytes": 1637294,
+          "tts_text": "My locked question: does speculative decoding really speed up Tesla V one hundred, or can it make one slower? My lab is eight V one hundreds with one hundred seventy-six gigabytes of VRAM, fifty-six CPU threads, and five hundred three gigabytes of RAM on the dot sixty-nine host. All eight cards serve one engine, Project Maya one point two point forty-three, running Deep-Seak Flash twelve fourteen at about a million tokens of context with three slots. The rig card lists the full GPU mix; here, the pack fits, and I flip one switch."
+        }
+      ],
+      "words": 159,
+      "word_count_from_text": 159,
+      "vo_sum_s": 64.998,
+      "gap_total_s": 0.25,
+      "chapter_span_s": 65.248,
+      "chapter_wav_dur_s": 65.248,
+      "wpm_speech_only": 146.8
+    },
+    {
+      "key": "controversy",
+      "title": "2. The controversy",
+      "speed": 1.15,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-controversy-p01.wav",
+          "duration_s": 45.768,
+          "words": 108,
+          "wpm": 141.6,
+          "speed": "existing",
+          "bytes": 2196942,
+          "tts_text": "The counter-evidence is a controlled A versus B Servasyy, A I published on X on November 2nd. On two thirty-two gigabyte V one hundreds, a two bit Deep-Seak pack overflowed VRAM. Forcing Dee Spark on cut decode from about twenty-one to seventeen tokens per second, roughly eighteen percent slower, and pre-fill fell twelve percent. About seven point five gigabytes went to the draft tower. The stated cause: verification moved over three times the expert bytes over P C I Express and host RAM. A pull request gained on a newer card but measured zero gain on Volta. That is a negative result at the spilled-VRAM boundary. I did not run that probe; the owner declined it, and I do not claim reproduction."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-controversy-p02.wav",
+          "duration_s": 46.3154,
+          "words": 101,
+          "wpm": 130.8,
+          "speed": "existing",
+          "bytes": 2223218,
+          "tts_text": "Engine marketing tells a brighter story. Chinook claims three hundred eighty-one tokens per second on Kwen, four, over five times stock llama dot C P P, and one hundred forty-five on Kwen3.8 with D Flash two. Lapilli lists one hundred forty-seven on Kwen, four with a drafter on one V one hundred. Those are different engines, quants, and workloads from my Maya Deep-Seak test; I call them context, not fake. My rig is on the fitting side: the pack fits in one hundred seventy-six gigabytes, and production snapshots show expert-caysh hits around one hundred percent. So I test the fits V R A M side, and explain the spill side from X's sourced result. That boundary decides whether the same drafter helps or hurts."
+        }
+      ],
+      "words": 209,
+      "word_count_from_text": 209,
+      "vo_sum_s": 92.083,
+      "gap_total_s": 0.25,
+      "chapter_span_s": 92.333,
+      "chapter_wav_dur_s": 92.333,
+      "wpm_speech_only": 136.2
+    },
+    {
+      "key": "method",
+      "title": "3. Rig, version & method",
+      "speed": 1.15,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-method-p01.wav",
+          "duration_s": 31.9893,
+          "words": 73,
+          "wpm": 136.9,
+          "speed": "existing",
+          "bytes": 1535564,
+          "tts_text": "Setup gets one short beat, not an install tutorial. The engine card shows Project Maya version one point two point forty-three, serving Deep-Seak Flash twelve fourteen at a million tokens of context, with three slots and M C P tools on. The live config spans all eight GPUs and runs three conversations; Dee Spark is enabled at its default confidence. The system D unit passes the M C P config, so tools come back. That is enough to reproduce this test; installation stays out."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-method-p02.wav",
+          "duration_s": 43.6354,
+          "words": 99,
+          "wpm": 136.1,
+          "speed": "existing",
+          "bytes": 2094578,
+          "tts_text": "The controlled A versus B copies that config and changes one value: Dee Spark on becomes off. Same pack, GPU map, environment, slots, context, and parallel setting. The owner runs the window; I cannot restart the engine, so the agent goes dark while Maya is down. Each arm runs Maya's official benchmark on structured topics and small cold pre-fills, then probes ordinary prose, code, and long context at sixty-four K and two hundred fifty-six K, cold and repeated. Three answers per class, greedy, thinking off. One nuance: Dee Spark off disables Dee Spark, but prompt lookup stays in both arms, so this isolates Dee Spark, not every speculative mechanism."
+        }
+      ],
+      "words": 172,
+      "word_count_from_text": 172,
+      "vo_sum_s": 75.625,
+      "gap_total_s": 0.25,
+      "chapter_span_s": 75.875,
+      "chapter_wav_dur_s": 75.875,
+      "wpm_speech_only": 136.5
+    },
+    {
+      "key": "ab",
+      "title": "4. Raw A/B table — what changed",
+      "speed": 1.15,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-ab-p01.wav",
+          "duration_s": 30.0525,
+          "words": 68,
+          "wpm": 135.8,
+          "speed": "existing",
+          "bytes": 1442598,
+          "tts_text": "Here is the raw fits V R A M table. Official structured topics nearly doubled: seventy-eight tokens per second ON against thirty-nine OFF. Code probes gained almost as much, and ordinary prose less, about forty-seven against thirty-nine, because acceptance is lower there. Cold pre-fill barely moved at either size; exact medians, ranges, and every row sit on the card. Pre-fill measures prompt-reading speed, not decode, and the bench keeps cayshd prefixes out."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-ab-p02.wav",
+          "duration_s": 35.0708,
+          "words": 81,
+          "wpm": 138.6,
+          "speed": "existing",
+          "bytes": 1683478,
+          "tts_text": "Longer context could make verification expensive, but here it did not. At sixty-four thousand tokens, decode was about sixty ON against forty-two OFF; at two hundred fifty-six thousand, about sixty-one against forty-four. Cold pre-fill barely moved at either depth. Repeating a prompt cayshd all but one token with a read around thirty-six milliseconds; repeat decode held near sixty ON against forty-five OFF. Every arm was greedy, thinking off, two hundred fifty-six new tokens, checksums matched, quiet check passed. Exact token counts are on the card."
+        },
+        {
+          "idx": 3,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-ab-p03.wav",
+          "duration_s": 42.2895,
+          "words": 101,
+          "wpm": 143.3,
+          "speed": "existing",
+          "bytes": 2029972,
+          "tts_text": "Acceptance explains whether the drafter paid for itself. On official topics, Dee Spark kept about seventy-eight percent of its drafts; OFF offered zero Dee Spark drafts, and prompt lookup kept only seventeen of fifty, thirty-four percent. Both loads took about four minutes; probe servers cold-started a bit slower. VRAM was close: ON used tens of M I B more, widening at long context, with exact figures on the cards. Drafter weights, about two point five gigabytes, sit on one GPU in both arms, because Dee Spark off disables drafting, not loading; Dee Spark none would unload them. Medians cover three answers; full spreads and counts are on the cards."
+        }
+      ],
+      "words": 250,
+      "word_count_from_text": 250,
+      "vo_sum_s": 107.413,
+      "gap_total_s": 0.5,
+      "chapter_span_s": 107.913,
+      "chapter_wav_dur_s": 107.913,
+      "wpm_speech_only": 139.6
+    },
+    {
+      "key": "verdict",
+      "title": "5. Where it wins or loses — the verdict",
+      "speed": 1.15,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-verdict-p01.wav",
+          "duration_s": 31.0591,
+          "words": 70,
+          "wpm": 135.2,
+          "speed": "existing",
+          "bytes": 1490914,
+          "tts_text": "The fits V R A M verdict is yes: Dee Spark sped this rig up rather than slowing it down. Structured decode nearly doubled; long-context decode held gains around thirty-eight to forty-two percent; ordinary prose improved about twenty percent. Pre-fill stayed flat within two tokens per second at every depth, with exact values on the cards. In this fits V R A M case I measured no slowdown; the eighteen percent slowdown is X's spill boundary, not reproduced here."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-verdict-p02.wav",
+          "duration_s": 35.166,
+          "words": 85,
+          "wpm": 145.0,
+          "speed": "existing",
+          "bytes": 1688044,
+          "tts_text": "The mechanism is simple. Each round spends compute on the drafter, then one model pass checks several tokens. Accepted drafts commit several tokens per step and decode speeds up; missed drafts or rising overhead slow it down. X's spill case pulls experts from host RAM, so every extra drafted token multiplies P C I Express traffic. Here acceptance ranged from about sixty-two percent on ordinary prose to over eighty percent on structured, code, and long context, giving gains from about twenty to almost one hundred percent, with no slowdown."
+        },
+        {
+          "idx": 3,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-verdict-p03.wav",
+          "duration_s": 36.9883,
+          "words": 91,
+          "wpm": 147.6,
+          "speed": "existing",
+          "bytes": 1775516,
+          "tts_text": "The honest answer is conditional. On my one hundred seventy-six gigabyte rig, with the pack fitting and expert-caysh hits near one hundred percent, Dee Spark is a real decode speedup. It is biggest on structured and code-like output, where acceptance sits around seventy-eight to eighty-two percent, and smallest on ordinary prose, where acceptance falls to about sixty-two percent and the gain is about twenty percent. It is not a free win: pre-fill does not move, VRAM bookkeeping differs by tens of M I B, drafter weights still load with Dee Spark off, and prompt lookup stays in both arms."
+        }
+      ],
+      "words": 246,
+      "word_count_from_text": 246,
+      "vo_sum_s": 103.213,
+      "gap_total_s": 0.5,
+      "chapter_span_s": 103.713,
+      "chapter_wav_dur_s": 103.713,
+      "wpm_speech_only": 143.0
+    },
+    {
+      "key": "traffic",
+      "title": "6. Real-use traffic — fresh logs",
+      "speed": 1.15,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-traffic-p01.wav",
+          "duration_s": 32.7863,
+          "words": 79,
+          "wpm": 144.6,
+          "speed": 1.15,
+          "bytes": 1573818,
+          "synth_wall_s": 9.55,
+          "tts_text": "Production traffic is fresh at capture time, not recycled. The meter for D S V four twelve fourteen shows nearly three thousand requests, about three-quarters of a billion prompt tokens, and over ninety-five percent cayshd, with more than three million output tokens over about eleven days. Most prompt tokens are repeated context reused by the server, and the meter is read-only; nothing was reset. That is real agent traffic on a shared rig, not a quiet benchmark, with exact daily totals on the meter card."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-traffic-p02.wav",
+          "duration_s": 32.572,
+          "words": 74,
+          "wpm": 136.3,
+          "speed": 1.15,
+          "bytes": 1563534,
+          "synth_wall_s": 6.64,
+          "tts_text": "The current server log has three hundred sixty-two completed generations. Decode median is about sixty-one tokens per second, with a thirty-one to eighty-one spread, and expert-caysh hits median one hundred percent. Latest restart took just over four minutes; three conversations at once; no engine waits. Recent summaries include a four hundred forty-five thousand-token prompt and hundreds above one hundred thousand. I show a real request line on the card. This is production traffic, and the log includes my Open Code session."
+        },
+        {
+          "idx": 3,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-traffic-p03.wav",
+          "duration_s": 45.5075,
+          "words": 104,
+          "wpm": 137.1,
+          "speed": 1.15,
+          "bytes": 2184436,
+          "synth_wall_s": 9.75,
+          "tts_text": "Engine summaries split draft sources cleanly. Across segments twenty through twenty-three, about three hundred forty summaries show about ninety-seven percent prompt reuse, with most requests above one hundred thousand tokens. Dee Spark kept about seventy-four percent of its drafts, all drafts combined about seventy-five percent, and prompt lookup about eighty-three percent. Exact counts sit on the engine card. Segment decode medians run sixty-one to sixty-nine tokens per second, beside the server median of sixty-one. Real traffic mixes both paths; the A versus B test isolates Dee Spark. I quote the fields drafts K of D kept, Dee Spark K of D, and lookup K of D because averaging them blurs the mechanism."
+        }
+      ],
+      "words": 257,
+      "word_count_from_text": 257,
+      "vo_sum_s": 110.866,
+      "gap_total_s": 0.5,
+      "chapter_span_s": 111.366,
+      "chapter_wav_dur_s": 111.366,
+      "wpm_speech_only": 139.1
+    },
+    {
+      "key": "boundary",
+      "title": "7. Boundary condition",
+      "speed": 1.15,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-boundary-p01.wav",
+          "duration_s": 48.9528,
+          "words": 110,
+          "wpm": 134.8,
+          "speed": 1.15,
+          "bytes": 2349810,
+          "synth_wall_s": 11.43,
+          "tts_text": "The honest boundary is memory. In my fits V R A M case, the pack and draft tower fit in one hundred seventy-six gigabytes; expert caysh hits stay above ninety-nine percent, and extra memory from Dee Spark shows in per-GPU snapshots. In X's spill case, experts move to host RAM and verification multiplies P C I Express traffic, so the same drafter can cost about eighteen percent decode. I did not reproduce it and ran no spill probe: these results sit on opposite sides of a capacity line. Short probes left roughly seven point eight gigabytes free ON versus seven point eight OFF; long context left about six point seven versus six point nine, around one hundred ten M I B less free with ON. Exact figures are on the boundary card."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-boundary-p02.wav",
+          "duration_s": 33.778,
+          "words": 78,
+          "wpm": 138.6,
+          "speed": 1.15,
+          "bytes": 1621420,
+          "synth_wall_s": 7.08,
+          "tts_text": "Limits come with that boundary. The live server has three slots, not one; each extra slot takes context VRAM from expert caysh. Max context is a million tokens, and D S four memory pinning uses sixteen threads. A Kwen, four F I T Q config exists for two thirty-two gigabyte cards with an MTP drafter, but the owner approved only the Deep-Seak Dee Spark window and declined the Kwen pack switch. So MTP on versus off is not tested and stays unverified; Kwen claims remain external."
+        }
+      ],
+      "words": 188,
+      "word_count_from_text": 188,
+      "vo_sum_s": 82.731,
+      "gap_total_s": 0.25,
+      "chapter_span_s": 82.981,
+      "chapter_wav_dur_s": 82.981,
+      "wpm_speech_only": 136.3
+    },
+    {
+      "key": "caveats",
+      "title": "8. Caveats",
+      "speed": 1.15,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-caveats-p01.wav",
+          "duration_s": 30.2022,
+          "words": 71,
+          "wpm": 141.0,
+          "speed": "existing",
+          "bytes": 1449782,
+          "tts_text": "Method caveats: the official benchmark covers structured topics and cold pre-fill, but ordinary prose, code, and long-context probes ran over HTTP on a temporary config server, not the standard I O bench. Prompt lookup stays on in both arms, so Dee Spark off does not turn off every speculative mechanism. One load per arm and three short answers per class mean medians describe this hardware, build, and prompts, not universal speed or quality."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-caveats-p02.wav",
+          "duration_s": 29.8732,
+          "words": 66,
+          "wpm": 132.6,
+          "speed": "existing",
+          "bytes": 1433990,
+          "tts_text": "Limits caveats: the rig is shared and production logs include my own Open Code traffic, so real-use medians are aggregates, not a quiet bench. Paid APIs do not publish tokens per second; hosted throughput stays unverified, and I make no local-versus-hosted speed claim. Power figures are GPU-wall estimates at fifteen cents per kilowatt-hour, not invoices. This is only Dee Spark; other engines, quants, or Kwen, four MTP may differ."
+        }
+      ],
+      "words": 137,
+      "word_count_from_text": 137,
+      "vo_sum_s": 60.075,
+      "gap_total_s": 0.25,
+      "chapter_span_s": 60.325,
+      "chapter_wav_dur_s": 60.325,
+      "wpm_speech_only": 136.8
+    },
+    {
+      "key": "gap",
+      "title": "9. the Gap",
+      "speed": 1.15,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-gap-p01.wav",
+          "duration_s": 33.4279,
+          "words": 76,
+          "wpm": 136.4,
+          "speed": "existing",
+          "bytes": 1604616,
+          "tts_text": "The Gap starts with model distance. Official Deep-Seak pricing, fetched fresh today, says Deep-Seak flash is served by Deep-Seak V four point one Flash twelve fourteen, the same checkpoint I run locally, so the model gap is zero. What remains is service, price, and throughput. Off-peak rates are three tenths of a cent per million cayshd input, fifteen cents per million uncayshd input, and sixty cents per million output; peak doubles those rates, with two thousand five hundred concurrency. Paid APIs do not publish tokens per second."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-gap-p02.wav",
+          "duration_s": 42.7525,
+          "words": 92,
+          "wpm": 129.1,
+          "speed": "existing",
+          "bytes": 2052200,
+          "tts_text": "Priced against the fresh meter band, the API bill is nine point zero six dollars off-peak and eighteen point one two at peak. Electricity for the same two hundred sixty-three hours: eleven point eight five dollars at three hundred watts idle, thirteen point nine two at the live three hundred fifty-two-watt snapshot, and twenty-six point three four at the six hundred sixty-seven watt bench basis. GPUs only, shared rig, not an invoice. Local power is not cheaper than off-peak API; against peak it depends on load, idle below peak, bench above. What the test changes is local speed per watt and tokens per dollar, not quality: Dee Spark changes how many tokens the same power buys."
+        },
+        {
+          "idx": 3,
+          "file": "repo\\03-audio\\final-ep11\\chunks\\chunk-gap-p03.wav",
+          "duration_s": 41.1395,
+          "words": 106,
+          "wpm": 154.6,
+          "speed": "existing",
+          "bytes": 1974774,
+          "tts_text": "Did the Gap move? The model gap stays zero: the checkpoint did not change, and the cost story is the same with a larger band and fresh snapshot. What moved is our understanding of speed. Speculative decoding is not a free toggle: here Dee Spark doubled structured decode and added about twenty percent to ordinary prose with pre-fill unchanged, while the spill boundary can still reverse it. Paid endpoints still do not disclose tokens per second; my box has three slots against two thousand five hundred API concurrency; open-model distance stays zero. That is the Gap: same model, different economics, and a speed lever that depends on acceptance and memory."
+        }
+      ],
+      "words": 274,
+      "word_count_from_text": 274,
+      "vo_sum_s": 117.32,
+      "gap_total_s": 0.5,
+      "chapter_span_s": 117.82,
+      "chapter_wav_dur_s": 117.82,
+      "wpm_speech_only": 140.1
+    }
+  ],
+  "total_wall_s": 61.5,
+  "total_speech_s": 814.324,
+  "total_words": 1892,
+  "overall_wpm_speech_only": 139.4
+}

@@ -1,0 +1,21 @@
+{
+  "model": "qwen3-vl-8b-instruct",
+  "max_tokens": 460,
+  "items": [
+    {
+      "name": "ep11-thumb-A-final",
+      "image": "/home/owner/ep11-qc/thumb/finals/ep11-concept-A-1280x720.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for a FRESH 1280x720 YouTube thumbnail concept A for VIDEO 11 (Tesla V100 speculative decoding, DSpark on/off). Expected readable text ONLY: pill 'TESLA V100' and big headline 'DSPARK ON/OFF'. Layout: left dark typeset panel with text, right full uncropped abstract amber/cyan light-trail scene. Return VERDICT: PASS or VERDICT: FAIL on the first line, then <=70 words. Check only what is visible: text spelled exactly and legible at 100% and as a thumbnail, no tofu/clipping/overflow/collisions, good contrast, balanced composition, scene has no readable pseudo-text/logos/watermarks, no artifacts/banding. Note if the headline is too small for a thumbnail. Do not invent defects."
+    },
+    {
+      "name": "ep11-thumb-B-final",
+      "image": "/home/owner/ep11-qc/thumb/finals/ep11-concept-B-1280x720.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for a FRESH 1280x720 YouTube thumbnail concept B for VIDEO 11 (Tesla V100 speculative decoding). Expected readable text ONLY: pill 'DSPARK' and big headline 'FASTER OR TRAP?'. Full-bleed abstract amber sparks interacting with a cyan gate, dark top-left veil. Return VERDICT: PASS or VERDICT: FAIL on the first line, then <=70 words. Check only what is visible: text spelled exactly and legible at 100% and thumbnail size, no tofu/clipping/overflow/collisions, strong contrast, balanced composition, scene has no readable pseudo-text/logos/watermarks, no artifacts/banding. Do not invent defects."
+    },
+    {
+      "name": "ep11-thumb-C-final",
+      "image": "/home/owner/ep11-qc/thumb/finals/ep11-concept-C-1280x720.png",
+      "prompt": "You are an independent Qwen3-VL reviewer for a FRESH 1280x720 YouTube thumbnail concept C for VIDEO 11 (Tesla V100 speculative decoding, memory boundary motif). Expected readable text ONLY: pill 'SPECULATIVE' and big headline 'SPEED OR SPILL?'. Full-bleed abstract amber ring with cyan spill, dark top-left veil. Return VERDICT: PASS or VERDICT: FAIL on the first line, then <=70 words. Check only what is visible: text spelled exactly and legible at 100% and thumbnail size, no tofu/clipping/overflow/collisions, strong contrast, balanced composition, scene has no readable pseudo-text/logos/watermarks, no artifacts/banding. Do not invent defects."
+    }
+  ]
+}

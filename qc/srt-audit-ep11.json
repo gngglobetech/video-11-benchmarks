@@ -1,0 +1,14 @@
+{
+  "source": "render-transcript-ep11.json",
+  "whisper_segments": 273,
+  "cues": 273,
+  "video_duration_s": 821.774,
+  "transcript_duration_s": 821.774,
+  "srt_end_s": 821.774,
+  "coverage_s": 821.774,
+  "coverage_pct": 100.0,
+  "gaps": 0,
+  "overlaps": 0,
+  "max_lines_per_cue": 2,
+  "srt_path": "repo\\05-exports\\video-11-draft-v1.srt"
+}

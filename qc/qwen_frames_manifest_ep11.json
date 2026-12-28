@@ -1,0 +1,124 @@
+{
+  "model": "qwen3-vl-8b-instruct",
+  "max_tokens": 800,
+  "items": [
+    {
+      "name": "frame-sheet-1",
+      "image": "/home/owner/ep11-qc/render-sheets/sheet-1.png",
+      "prompt": "You are an independent vision reviewer for 4-frame sheets extracted from the FINAL 1920x1080@30 render of VIDEO 11 draft v1 (Does Speculative Decoding Really Speed Up Tesla V100? I Tested Both Ways, ~13:42). Each 1920x1080 sheet has FOUR 960x540 frames from the 1920x1080 render (top-left, top-right, bottom-left, bottom-right). Tile map for this sheet: top-left frame 1 @ 00:25 -> expected card 'title-open': Title/open card: locked question 'Does Speculative Decoding Really Speed Up Tesla V100? I Tested Both Ways' + ON/OFF split; no title baked into render.; top-right frame 2 @ 01:17 -> expected card 'x-spill-case': X spill case card: servasyy_ai 2026-11-02 controlled A/B, 2x V100-32GB 64 GB, 2-bit pack, decode 20.7 -> 17.0 (-18%), prefill -12%, 7.5 GB draft tower, external/not reproduced label.; bottom-left frame 3 @ 02:08 -> expected card 'claims-vs-boundary': Marketing vs boundary card: Chinook/Lapilli Qwen claims vs Maya DeepSeek test; 176 GB fits-VRAM rig vs X spill boundary; sources/dates.; bottom-right frame 4 @ 02:59 -> expected card 'rig-sheet': Rig sheet: 8 V100s (3x32 + 5x16 = 176 GiB), 56 CPU threads, 503 GiB RAM, Maya v1.2.43, dsv4-1214, 3 slots, 1M ctx, config md5.. Return VERDICT: PASS or VERDICT: FAIL on the first line, then one line for this sheet PASS/FAIL with defects by tile. Check ONLY what is visible: every tile shows its expected fresh 1920x1080 ep11 card (not blank/wrong/old VIDEO 9 or 10 assets, not AI terminal screens); text legible at half-size with no tofu/clipping/collisions; key numbers/spellings read correctly where legible; no artifacts/stretching/old reused cards. Be concise, <=85 words. Do not invent defects."
+    },
+    {
+      "name": "frame-sheet-2",
+      "image": "/home/owner/ep11-qc/render-sheets/sheet-2.png",
+      "prompt": "You are an independent vision reviewer for 4-frame sheets extracted from the FINAL 1920x1080@30 render of VIDEO 11 draft v1 (Does Speculative Decoding Really Speed Up Tesla V100? I Tested Both Ways, ~13:42). Each 1920x1080 sheet has FOUR 960x540 frames from the 1920x1080 render (top-left, top-right, bottom-left, bottom-right). Tile map for this sheet: top-left frame 5 @ 03:51 -> expected card 'method-ab': Method A/B card: official bench structured topics + cold prefills, HTTP probes ordinary/code/64K/256K, only --dspark on->off delta, prompt lookup on both arms, quiet check.; top-right frame 6 @ 04:42 -> expected card 'ab-table-context': Long-context table: 64K/256K cold prefill + decode, cached repeat tokens/read ms, repeat decode, checksums/quiet pass.; bottom-left frame 7 @ 05:33 -> expected card 'ab-acceptance-vram': Acceptance + VRAM: DSpark ON 543/693 = 78.35%, OFF 0/0 DSpark and lookup 17/50 = 34%; VRAM used 170,486 vs 170,440 MiB, 46/110 MiB deltas, 2.54 GB drafter both arms.; bottom-right frame 8 @ 06:25 -> expected card 'draft-counts': Draft acceptance counts: official 78.35/78.4, code 80.7, long context 81.6, ordinary 61.9; exact DSpark/all-draft fields.. Return VERDICT: PASS or VERDICT: FAIL on the first line, then one line for this sheet PASS/FAIL with defects by tile. Check ONLY what is visible: every tile shows its expected fresh 1920x1080 ep11 card (not blank/wrong/old VIDEO 9 or 10 assets, not AI terminal screens); text legible at half-size with no tofu/clipping/collisions; key numbers/spellings read correctly where legible; no artifacts/stretching/old reused cards. Be concise, <=85 words. Do not invent defects."
+    },
+    {
+      "name": "frame-sheet-3",
+      "image": "/home/owner/ep11-qc/render-sheets/sheet-3.png",
+      "prompt": "You are an independent vision reviewer for 4-frame sheets extracted from the FINAL 1920x1080@30 render of VIDEO 11 draft v1 (Does Speculative Decoding Really Speed Up Tesla V100? I Tested Both Ways, ~13:42). Each 1920x1080 sheet has FOUR 960x540 frames from the 1920x1080 render (top-left, top-right, bottom-left, bottom-right). Tile map for this sheet: top-left frame 9 @ 07:16 -> expected card 'verdict-conditional': Conditional verdict card: fits-VRAM yes; spill boundary external; not free win; prefill flat; drafter loads with off.; top-right frame 10 @ 08:07 -> expected card 'server-log': Current server log card: 362 completed generations, decode median 61.4, p10 31.0/p90 81.1, cache median 100/min 99.6, cold start 266 s, 3 slots, max prompt 444,904, real done line.; bottom-left frame 11 @ 08:59 -> expected card 'engine-dspark': Engine summaries card: segments 20-23, 344 summaries, 97.39% reuse, DSpark 312,670/421,789 74.13%, all 342,687/457,957 74.83%, lookup 30,017/36,168 82.99%, verbatim request line.; bottom-right frame 12 @ 09:50 -> expected card 'boundary-fits-spills': Boundary card: X 64 GB spill -18% vs our 176 GiB fits decode +20..99.5% / prefill flat; free VRAM short 7,772 vs 7,818, long 6,742 vs 6,852 (~110 MiB); no spill probe label.. Return VERDICT: PASS or VERDICT: FAIL on the first line, then one line for this sheet PASS/FAIL with defects by tile. Check ONLY what is visible: every tile shows its expected fresh 1920x1080 ep11 card (not blank/wrong/old VIDEO 9 or 10 assets, not AI terminal screens); text legible at half-size with no tofu/clipping/collisions; key numbers/spellings read correctly where legible; no artifacts/stretching/old reused cards. Be concise, <=85 words. Do not invent defects."
+    },
+    {
+      "name": "frame-sheet-4",
+      "image": "/home/owner/ep11-qc/render-sheets/sheet-4.png",
+      "prompt": "You are an independent vision reviewer for 4-frame sheets extracted from the FINAL 1920x1080@30 render of VIDEO 11 draft v1 (Does Speculative Decoding Really Speed Up Tesla V100? I Tested Both Ways, ~13:42). Each 1920x1080 sheet has FOUR 960x540 frames from the 1920x1080 render (top-left, top-right, bottom-left, bottom-right). Tile map for this sheet: top-left frame 13 @ 10:42 -> expected card 'limits-map': Limits map: 3 slots, 1M ctx, DS4 engram RAM pin 16 threads, DSpark drafter loaded with off not none; Qwen4 FITQ MTP config exists but not tested / UNVERIFIED.; top-right frame 14 @ 11:33 -> expected card 'caveats-limits': Limits caveats: shared rig / OpenCode traffic, paid API tok/s unpublished, power estimates not invoices, DSpark-only arm.; bottom-left frame 15 @ 12:24 -> expected card 'gap-receipt': the Gap receipt card: API $9.06 off-peak/$18.12 peak vs power $11.85 idle300/$13.92 live352.46W/$26.34 bench667 for 263.3 h; GPUs-only, not invoice.; bottom-right frame 16 @ 13:16 -> expected card 'gap-endcard': the Gap end card: model gap 0, gap did not move, DSpark speed lever, verdict + sign-off + end card.. Return VERDICT: PASS or VERDICT: FAIL on the first line, then one line for this sheet PASS/FAIL with defects by tile. Check ONLY what is visible: every tile shows its expected fresh 1920x1080 ep11 card (not blank/wrong/old VIDEO 9 or 10 assets, not AI terminal screens); text legible at half-size with no tofu/clipping/collisions; key numbers/spellings read correctly where legible; no artifacts/stretching/old reused cards. Be concise, <=85 words. Do not invent defects."
+    }
+  ],
+  "frames": [
+    {
+      "index": 1,
+      "t": 25,
+      "card": "title-open",
+      "desc": "Title/open card: locked question 'Does Speculative Decoding Really Speed Up Tesla V100? I Tested Both Ways' + ON/OFF split; no title baked into render."
+    },
+    {
+      "index": 2,
+      "t": 77,
+      "card": "x-spill-case",
+      "desc": "X spill case card: servasyy_ai 2026-11-02 controlled A/B, 2x V100-32GB 64 GB, 2-bit pack, decode 20.7 -> 17.0 (-18%), prefill -12%, 7.5 GB draft tower, external/not reproduced label."
+    },
+    {
+      "index": 3,
+      "t": 128,
+      "card": "claims-vs-boundary",
+      "desc": "Marketing vs boundary card: Chinook/Lapilli Qwen claims vs Maya DeepSeek test; 176 GB fits-VRAM rig vs X spill boundary; sources/dates."
+    },
+    {
+      "index": 4,
+      "t": 179,
+      "card": "rig-sheet",
+      "desc": "Rig sheet: 8 V100s (3x32 + 5x16 = 176 GiB), 56 CPU threads, 503 GiB RAM, Maya v1.2.43, dsv4-1214, 3 slots, 1M ctx, config md5."
+    },
+    {
+      "index": 5,
+      "t": 231,
+      "card": "method-ab",
+      "desc": "Method A/B card: official bench structured topics + cold prefills, HTTP probes ordinary/code/64K/256K, only --dspark on->off delta, prompt lookup on both arms, quiet check."
+    },
+    {
+      "index": 6,
+      "t": 282,
+      "card": "ab-table-context",
+      "desc": "Long-context table: 64K/256K cold prefill + decode, cached repeat tokens/read ms, repeat decode, checksums/quiet pass."
+    },
+    {
+      "index": 7,
+      "t": 333,
+      "card": "ab-acceptance-vram",
+      "desc": "Acceptance + VRAM: DSpark ON 543/693 = 78.35%, OFF 0/0 DSpark and lookup 17/50 = 34%; VRAM used 170,486 vs 170,440 MiB, 46/110 MiB deltas, 2.54 GB drafter both arms."
+    },
+    {
+      "index": 8,
+      "t": 385,
+      "card": "draft-counts",
+      "desc": "Draft acceptance counts: official 78.35/78.4, code 80.7, long context 81.6, ordinary 61.9; exact DSpark/all-draft fields."
+    },
+    {
+      "index": 9,
+      "t": 436,
+      "card": "verdict-conditional",
+      "desc": "Conditional verdict card: fits-VRAM yes; spill boundary external; not free win; prefill flat; drafter loads with off."
+    },
+    {
+      "index": 10,
+      "t": 487,
+      "card": "server-log",
+      "desc": "Current server log card: 362 completed generations, decode median 61.4, p10 31.0/p90 81.1, cache median 100/min 99.6, cold start 266 s, 3 slots, max prompt 444,904, real done line."
+    },
+    {
+      "index": 11,
+      "t": 539,
+      "card": "engine-dspark",
+      "desc": "Engine summaries card: segments 20-23, 344 summaries, 97.39% reuse, DSpark 312,670/421,789 74.13%, all 342,687/457,957 74.83%, lookup 30,017/36,168 82.99%, verbatim request line."
+    },
+    {
+      "index": 12,
+      "t": 590,
+      "card": "boundary-fits-spills",
+      "desc": "Boundary card: X 64 GB spill -18% vs our 176 GiB fits decode +20..99.5% / prefill flat; free VRAM short 7,772 vs 7,818, long 6,742 vs 6,852 (~110 MiB); no spill probe label."
+    },
+    {
+      "index": 13,
+      "t": 642,
+      "card": "limits-map",
+      "desc": "Limits map: 3 slots, 1M ctx, DS4 engram RAM pin 16 threads, DSpark drafter loaded with off not none; Qwen4 FITQ MTP config exists but not tested / UNVERIFIED."
+    },
+    {
+      "index": 14,
+      "t": 693,
+      "card": "caveats-limits",
+      "desc": "Limits caveats: shared rig / OpenCode traffic, paid API tok/s unpublished, power estimates not invoices, DSpark-only arm."
+    },
+    {
+      "index": 15,
+      "t": 744,
+      "card": "gap-receipt",
+      "desc": "the Gap receipt card: API $9.06 off-peak/$18.12 peak vs power $11.85 idle300/$13.92 live352.46W/$26.34 bench667 for 263.3 h; GPUs-only, not invoice."
+    },
+    {
+      "index": 16,
+      "t": 796,
+      "card": "gap-endcard",
+      "desc": "the Gap end card: model gap 0, gap did not move, DSpark speed lever, verdict + sign-off + end card."
+    }
+  ]
+}

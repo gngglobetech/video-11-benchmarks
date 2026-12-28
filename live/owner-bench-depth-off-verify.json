@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "health_status_ok": true,
+    "version_1_2_43": true,
+    "model_dsv4_1214": true,
+    "ctx_1048576": true,
+    "mcp_tools_true": true,
+    "slots_3": true,
+    "models_loaded_dsv4_1214": true,
+    "config_md5_unchanged": true,
+    "calibration_restore_report_before_restart": true,
+    "service_active": true,
+    "no_temp_probe_process": true
+  },
+  "restore_report": {
+    "restored": [
+      {
+        "original": "/home/owner/Maya-data/models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-S/maya-ds4/expert-profile.bin",
+        "was": "c5ee07dcfc5153cee2b8fb0060c6b13d",
+        "expected": "ad51d5685acd338ad2f402acbc92a082",
+        "after": "ad51d5685acd338ad2f402acbc92a082"
+      }
+    ],
+    "config_md5": "03b4988f63d73c08ee92272df81ce5f5"
+  },
+  "config_md5": "03b4988f63d73c08ee92272df81ce5f5"
+}
